@@ -1,0 +1,211 @@
+schema: 1
+collection: msmarco_farrelevant
+resources:
+  documents/passages/bitext:
+    kind: documents
+    backend: huggingface
+    files:
+    - configuration: passages
+      split: bitext
+      file: data/passages/bitext.jsonl.gz
+      sha256: 89b7ac47ffc04d03961ff7ef062d21aab2f657e0c5f5a2682661f8ba6ebec9c2
+      target: input_data/bitext/AnswerFields.jsonl.gz
+      fields:
+      - doc_id
+      - doc2query_text_fusion
+      - text_raw
+      repo: searchivarius-tech/msmarco_farrelevant
+      revision: 1928745fe9226e24c60447aa31270f8c084e60e5
+  queries/questions/bitext:
+    kind: queries
+    backend: huggingface
+    files:
+    - configuration: questions
+      split: bitext
+      file: data/questions/bitext.jsonl.gz
+      sha256: 755edea058a26632ecc440d7f81f4163b663b8763e8d4495c6e6efe9cf744ca4
+      target: input_data/bitext/QuestionFields.jsonl
+      fields:
+      - query_id
+      - text
+      - text_raw
+      repo: searchivarius-tech/msmarco_farrelevant
+      revision: 1928745fe9226e24c60447aa31270f8c084e60e5
+  qrels/judgments/bitext:
+    kind: qrels
+    backend: huggingface
+    files:
+    - configuration: judgments
+      split: bitext
+      file: data/judgments/bitext.jsonl.gz
+      sha256: 824db87afd8d8bcc564a73923e68c1fe44783d4211daaf01d876731dacc058ee
+      target: input_data/bitext/qrels.txt
+      repo: searchivarius-tech/msmarco_farrelevant
+      revision: 1928745fe9226e24c60447aa31270f8c084e60e5
+  documents/passages/dev_official:
+    kind: documents
+    backend: huggingface
+    files:
+    - configuration: passages
+      split: dev_official
+      file: data/passages/dev_official.jsonl.gz
+      sha256: 795bf2be8e76f4d937d1456b271456ccd6e0e85e2cad72aa2676dfcb0d8aee30
+      target: input_data/dev_official/AnswerFields.jsonl.gz
+      fields:
+      - doc_id
+      - doc2query_text_fusion
+      - text_raw
+      repo: searchivarius-tech/msmarco_farrelevant
+      revision: 1928745fe9226e24c60447aa31270f8c084e60e5
+  queries/questions/dev_official:
+    kind: queries
+    backend: huggingface
+    files:
+    - configuration: questions
+      split: dev_official
+      file: data/questions/dev_official.jsonl.gz
+      sha256: 9e35b6fae909160934307666140a31b00768b6cb1070edc8afdba9520268a36a
+      target: input_data/dev_official/QuestionFields.jsonl
+      fields:
+      - query_id
+      - text
+      - text_raw
+      repo: searchivarius-tech/msmarco_farrelevant
+      revision: 1928745fe9226e24c60447aa31270f8c084e60e5
+  qrels/judgments/dev_official:
+    kind: qrels
+    backend: huggingface
+    files:
+    - configuration: judgments
+      split: dev_official
+      file: data/judgments/dev_official.jsonl.gz
+      sha256: 01d44afc0e658cd99b85a67f6da919ac266ad8c85b1df09326cf8af4b32eb31b
+      target: input_data/dev_official/qrels.txt
+      repo: searchivarius-tech/msmarco_farrelevant
+      revision: 1928745fe9226e24c60447aa31270f8c084e60e5
+  queries/questions/dev_official_sample1K:
+    kind: queries
+    backend: huggingface
+    files:
+    - configuration: questions
+      split: dev_official_sample1K
+      file: data/questions/dev_official_sample1K.jsonl.gz
+      sha256: 147ebeb9170b7dad3f87461616f37bb2ee16669ccc256965e8c121a4caeacfda
+      target: input_data/dev_official_sample1K/QuestionFields.jsonl
+      fields:
+      - query_id
+      - text
+      - text_raw
+      repo: searchivarius-tech/msmarco_farrelevant
+      revision: 1928745fe9226e24c60447aa31270f8c084e60e5
+  qrels/judgments/dev_official_sample1K:
+    kind: qrels
+    backend: huggingface
+    files:
+    - configuration: judgments
+      split: dev_official_sample1K
+      file: data/judgments/dev_official_sample1K.jsonl.gz
+      sha256: 01d44afc0e658cd99b85a67f6da919ac266ad8c85b1df09326cf8af4b32eb31b
+      target: input_data/dev_official_sample1K/qrels.txt
+      repo: searchivarius-tech/msmarco_farrelevant
+      revision: 1928745fe9226e24c60447aa31270f8c084e60e5
+  training_text/cedr_training_synthetic_text_raw_documents/export:
+    kind: training_text
+    backend: huggingface
+    files:
+    - configuration: cedr_training_synthetic_text_raw_documents
+      split: export
+      file: data/cedr_training_synthetic_text_raw_documents/export.jsonl.gz
+      sha256: ea9a558094fb2a0bf63bafe7452d362fcc03198608fda4800530a60cf0222e2b
+      target: derived_data/training/synthetic/text_raw/data_docs.tsv
+      repo: searchivarius-tech/msmarco_farrelevant
+      revision: 1928745fe9226e24c60447aa31270f8c084e60e5
+  training_text/cedr_training_synthetic_text_raw_queries/export:
+    kind: training_text
+    backend: huggingface
+    files:
+    - configuration: cedr_training_synthetic_text_raw_queries
+      split: export
+      file: data/cedr_training_synthetic_text_raw_queries/export.jsonl.gz
+      sha256: da7ac5283b82d2108e16150149c87d2cb95e20a03e2f40467916d3b23144d869
+      target: derived_data/training/synthetic/text_raw/data_query.tsv
+      repo: searchivarius-tech/msmarco_farrelevant
+      revision: 1928745fe9226e24c60447aa31270f8c084e60e5
+  qrels/cedr_training_synthetic_text_raw_qrels/export:
+    kind: qrels
+    backend: huggingface
+    files:
+    - configuration: cedr_training_synthetic_text_raw_qrels
+      split: export
+      file: data/cedr_training_synthetic_text_raw_qrels/export.jsonl.gz
+      sha256: e4ba505b9e1fc18f50987adf044aba02a53beca20d40e4c99d17c374d94d29a2
+      target: derived_data/training/synthetic/text_raw/qrels.txt
+      repo: searchivarius-tech/msmarco_farrelevant
+      revision: 1928745fe9226e24c60447aa31270f8c084e60e5
+  runs/cedr_training_synthetic_text_raw_candidates/dev:
+    kind: runs
+    backend: huggingface
+    files:
+    - configuration: cedr_training_synthetic_text_raw_candidates
+      split: dev
+      file: data/cedr_training_synthetic_text_raw_candidates/dev.jsonl.gz
+      sha256: 96e691823497d85570e54a3725122b0ea745e56800375c6d6f14cdffa4461349
+      target: derived_data/training/synthetic/text_raw/test_run.txt
+      repo: searchivarius-tech/msmarco_farrelevant
+      revision: 1928745fe9226e24c60447aa31270f8c084e60e5
+  training_pairs/cedr_training_synthetic_text_raw_pairs/train:
+    kind: training_pairs
+    backend: huggingface
+    files:
+    - configuration: cedr_training_synthetic_text_raw_pairs
+      split: train
+      file: data/cedr_training_synthetic_text_raw_pairs/train.jsonl.gz
+      sha256: 5e88f2b9964a73940a8b02947088a241c8730e11034bf923a30f1a3596249fc0
+      target: derived_data/training/synthetic/text_raw/train_pairs.tsv
+      repo: searchivarius-tech/msmarco_farrelevant
+      revision: 1928745fe9226e24c60447aa31270f8c084e60e5
+  experiment_config/exper_desc/default:
+    kind: experiment_config
+    backend: r2
+    files:
+    - target: exper_desc/bm25_lucene_test.json
+      key: flexneuart-data/msmarco_farrelevant/experiment_config/exper_desc/default/v1/ac302a067f4f237b2ad235cac841e8b97b6a58b08c6a65af778938ad77136cc7/exper_desc/bm25_lucene_test.json
+      sha256: ac302a067f4f237b2ad235cac841e8b97b6a58b08c6a65af778938ad77136cc7
+      bucket: searchivarius-tech
+      endpoint: https://361b56e622a4eab97e3e763cb1ba206b.r2.cloudflarestorage.com
+      public_base_url: https://pub-b634586b6a4b40f8a7157b208dffd5f7.r2.dev
+    - target: exper_desc/lucene_conf.json
+      key: flexneuart-data/msmarco_farrelevant/experiment_config/exper_desc/default/v1/a3296bb562773bd88bab4ee12f182fceca2e18c0bdcabad89a879e82d8647e43/exper_desc/lucene_conf.json
+      sha256: a3296bb562773bd88bab4ee12f182fceca2e18c0bdcabad89a879e82d8647e43
+      bucket: searchivarius-tech
+      endpoint: https://361b56e622a4eab97e3e763cb1ba206b.r2.cloudflarestorage.com
+      public_base_url: https://pub-b634586b6a4b40f8a7157b208dffd5f7.r2.dev
+  lucene_index/lucene_index/default:
+    kind: lucene_index
+    backend: r2
+    files:
+    - target: lucene_index/_0.cfe
+      key: flexneuart-data/msmarco_farrelevant/lucene_index/lucene_index/default/v1/6c362d7c2e17142ac12178c872e14795e503727fc0c7c31d2d69367c72d69a50/lucene_index/_0.cfe
+      sha256: 6c362d7c2e17142ac12178c872e14795e503727fc0c7c31d2d69367c72d69a50
+      bucket: searchivarius-tech
+      endpoint: https://361b56e622a4eab97e3e763cb1ba206b.r2.cloudflarestorage.com
+      public_base_url: https://pub-b634586b6a4b40f8a7157b208dffd5f7.r2.dev
+    - target: lucene_index/_0.cfs
+      key: flexneuart-data/msmarco_farrelevant/lucene_index/lucene_index/default/v1/440a3a83cc432253a95b0d24c240a977b75c97f2de5a3ba16f9a64570001a8e7/lucene_index/_0.cfs
+      sha256: 440a3a83cc432253a95b0d24c240a977b75c97f2de5a3ba16f9a64570001a8e7
+      bucket: searchivarius-tech
+      endpoint: https://361b56e622a4eab97e3e763cb1ba206b.r2.cloudflarestorage.com
+      public_base_url: https://pub-b634586b6a4b40f8a7157b208dffd5f7.r2.dev
+    - target: lucene_index/_0.si
+      key: flexneuart-data/msmarco_farrelevant/lucene_index/lucene_index/default/v1/98c01ddfdb2f59ed467e2942294f3ed2fc5863cdc59be08df42c17e1a3f254f8/lucene_index/_0.si
+      sha256: 98c01ddfdb2f59ed467e2942294f3ed2fc5863cdc59be08df42c17e1a3f254f8
+      bucket: searchivarius-tech
+      endpoint: https://361b56e622a4eab97e3e763cb1ba206b.r2.cloudflarestorage.com
+      public_base_url: https://pub-b634586b6a4b40f8a7157b208dffd5f7.r2.dev
+    - target: lucene_index/segments_1
+      key: flexneuart-data/msmarco_farrelevant/lucene_index/lucene_index/default/v1/ae10ea3c00329a7b209939f349771cd5f7edb5addb4b2252d890f97395e4bd50/lucene_index/segments_1
+      sha256: ae10ea3c00329a7b209939f349771cd5f7edb5addb4b2252d890f97395e4bd50
+      bucket: searchivarius-tech
+      endpoint: https://361b56e622a4eab97e3e763cb1ba206b.r2.cloudflarestorage.com
+      public_base_url: https://pub-b634586b6a4b40f8a7157b208dffd5f7.r2.dev
+    target: lucene_index
