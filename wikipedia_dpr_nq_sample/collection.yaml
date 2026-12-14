@@ -1,0 +1,710 @@
+schema: 1
+collection: wikipedia_dpr_nq_sample
+resources:
+  model1/giza_text_bert_tok/default:
+    kind: model1
+    backend: r2
+    files:
+    - target: derived_data/giza/text_bert_tok/output.t1.5.bin
+      key: flexneuart-data/wikipedia_dpr_nq_sample/model1/giza_text_bert_tok/default/v1/02ce3f792c8268b5cdd90790075100dc9b50e6a601b78ff2497feb66ac703a88/derived_data/giza/text_bert_tok/output.t1.5.bin
+      sha256: 02ce3f792c8268b5cdd90790075100dc9b50e6a601b78ff2497feb66ac703a88
+      bucket: searchivarius-tech
+      endpoint: https://361b56e622a4eab97e3e763cb1ba206b.r2.cloudflarestorage.com
+      public_base_url: https://pub-b634586b6a4b40f8a7157b208dffd5f7.r2.dev
+    - target: derived_data/giza/text_bert_tok/source.vcb
+      key: flexneuart-data/wikipedia_dpr_nq_sample/model1/giza_text_bert_tok/default/v1/da9fc377fce9049dcb49d95e6843fb447d102e444281bb04997cfbde7a4bbc4d/derived_data/giza/text_bert_tok/source.vcb
+      sha256: da9fc377fce9049dcb49d95e6843fb447d102e444281bb04997cfbde7a4bbc4d
+      bucket: searchivarius-tech
+      endpoint: https://361b56e622a4eab97e3e763cb1ba206b.r2.cloudflarestorage.com
+      public_base_url: https://pub-b634586b6a4b40f8a7157b208dffd5f7.r2.dev
+    - target: derived_data/giza/text_bert_tok/target.vcb
+      key: flexneuart-data/wikipedia_dpr_nq_sample/model1/giza_text_bert_tok/default/v1/97e773377c58826b3cec7f4e21fd28ea5f98ea6c75122c515e3f71f328918831/derived_data/giza/text_bert_tok/target.vcb
+      sha256: 97e773377c58826b3cec7f4e21fd28ea5f98ea6c75122c515e3f71f328918831
+      bucket: searchivarius-tech
+      endpoint: https://361b56e622a4eab97e3e763cb1ba206b.r2.cloudflarestorage.com
+      public_base_url: https://pub-b634586b6a4b40f8a7157b208dffd5f7.r2.dev
+  model1/giza_text_bert_tok_orig/default:
+    kind: model1
+    backend: r2
+    files:
+    - target: derived_data/giza/text_bert_tok.orig/output.Decoder.config
+      key: flexneuart-data/wikipedia_dpr_nq_sample/model1/giza_text_bert_tok_orig/default/v1/c30ec58c644b2437d4c8c2f9c6d8ff7b7fd544e4c8cc7e548e0433f51ea8fe73/derived_data/giza/text_bert_tok.orig/output.Decoder.config
+      sha256: c30ec58c644b2437d4c8c2f9c6d8ff7b7fd544e4c8cc7e548e0433f51ea8fe73
+      bucket: searchivarius-tech
+      endpoint: https://361b56e622a4eab97e3e763cb1ba206b.r2.cloudflarestorage.com
+      public_base_url: https://pub-b634586b6a4b40f8a7157b208dffd5f7.r2.dev
+    - target: derived_data/giza/text_bert_tok.orig/output.gizacfg
+      key: flexneuart-data/wikipedia_dpr_nq_sample/model1/giza_text_bert_tok_orig/default/v1/2dbb1f35f6288592dbb55df0dc3470a019ed945caab166bd2f194dd8cbf22d31/derived_data/giza/text_bert_tok.orig/output.gizacfg
+      sha256: 2dbb1f35f6288592dbb55df0dc3470a019ed945caab166bd2f194dd8cbf22d31
+      bucket: searchivarius-tech
+      endpoint: https://361b56e622a4eab97e3e763cb1ba206b.r2.cloudflarestorage.com
+      public_base_url: https://pub-b634586b6a4b40f8a7157b208dffd5f7.r2.dev
+    - target: derived_data/giza/text_bert_tok.orig/output.perp
+      key: flexneuart-data/wikipedia_dpr_nq_sample/model1/giza_text_bert_tok_orig/default/v1/50e16b69fcf247a80d745e7da21b20dd582d3e77e9d6853b44f94aa5c9b37f30/derived_data/giza/text_bert_tok.orig/output.perp
+      sha256: 50e16b69fcf247a80d745e7da21b20dd582d3e77e9d6853b44f94aa5c9b37f30
+      bucket: searchivarius-tech
+      endpoint: https://361b56e622a4eab97e3e763cb1ba206b.r2.cloudflarestorage.com
+      public_base_url: https://pub-b634586b6a4b40f8a7157b208dffd5f7.r2.dev
+    - target: derived_data/giza/text_bert_tok.orig/output.t1.5
+      key: flexneuart-data/wikipedia_dpr_nq_sample/model1/giza_text_bert_tok_orig/default/v1/4ea38b6eca2271c61fc92e1fa0cd97139879a37137457eaa10b0b9f4575d993f/derived_data/giza/text_bert_tok.orig/output.t1.5
+      sha256: 4ea38b6eca2271c61fc92e1fa0cd97139879a37137457eaa10b0b9f4575d993f
+      bucket: searchivarius-tech
+      endpoint: https://361b56e622a4eab97e3e763cb1ba206b.r2.cloudflarestorage.com
+      public_base_url: https://pub-b634586b6a4b40f8a7157b208dffd5f7.r2.dev
+    - target: derived_data/giza/text_bert_tok.orig/source.vcb
+      key: flexneuart-data/wikipedia_dpr_nq_sample/model1/giza_text_bert_tok_orig/default/v1/da9fc377fce9049dcb49d95e6843fb447d102e444281bb04997cfbde7a4bbc4d/derived_data/giza/text_bert_tok.orig/source.vcb
+      sha256: da9fc377fce9049dcb49d95e6843fb447d102e444281bb04997cfbde7a4bbc4d
+      bucket: searchivarius-tech
+      endpoint: https://361b56e622a4eab97e3e763cb1ba206b.r2.cloudflarestorage.com
+      public_base_url: https://pub-b634586b6a4b40f8a7157b208dffd5f7.r2.dev
+    - target: derived_data/giza/text_bert_tok.orig/target.vcb
+      key: flexneuart-data/wikipedia_dpr_nq_sample/model1/giza_text_bert_tok_orig/default/v1/97e773377c58826b3cec7f4e21fd28ea5f98ea6c75122c515e3f71f328918831/derived_data/giza/text_bert_tok.orig/target.vcb
+      sha256: 97e773377c58826b3cec7f4e21fd28ea5f98ea6c75122c515e3f71f328918831
+      bucket: searchivarius-tech
+      endpoint: https://361b56e622a4eab97e3e763cb1ba206b.r2.cloudflarestorage.com
+      public_base_url: https://pub-b634586b6a4b40f8a7157b208dffd5f7.r2.dev
+  model1/giza_generated_text_bert_tok/default:
+    kind: model1
+    backend: r2
+    files:
+    - target: derived_data/giza_generated/text_bert_tok/output.t1.5.bin
+      key: flexneuart-data/wikipedia_dpr_nq_sample/model1/giza_generated_text_bert_tok/default/v1/f802e4aef215530bf2e95dad0301793cad8693ca6bfa64dbb4630672d9774b7b/derived_data/giza_generated/text_bert_tok/output.t1.5.bin
+      sha256: f802e4aef215530bf2e95dad0301793cad8693ca6bfa64dbb4630672d9774b7b
+      bucket: searchivarius-tech
+      endpoint: https://361b56e622a4eab97e3e763cb1ba206b.r2.cloudflarestorage.com
+      public_base_url: https://pub-b634586b6a4b40f8a7157b208dffd5f7.r2.dev
+    - target: derived_data/giza_generated/text_bert_tok/source.vcb
+      key: flexneuart-data/wikipedia_dpr_nq_sample/model1/giza_generated_text_bert_tok/default/v1/168a01529e617f9020a840a1ce87bd2bb5e935095ad95049af9ad56d3ecc82cf/derived_data/giza_generated/text_bert_tok/source.vcb
+      sha256: 168a01529e617f9020a840a1ce87bd2bb5e935095ad95049af9ad56d3ecc82cf
+      bucket: searchivarius-tech
+      endpoint: https://361b56e622a4eab97e3e763cb1ba206b.r2.cloudflarestorage.com
+      public_base_url: https://pub-b634586b6a4b40f8a7157b208dffd5f7.r2.dev
+    - target: derived_data/giza_generated/text_bert_tok/target.vcb
+      key: flexneuart-data/wikipedia_dpr_nq_sample/model1/giza_generated_text_bert_tok/default/v1/2480010ee04757fc36da0c6fa4d40d1f61cbc835c3b26705348d19a8aa49cafe/derived_data/giza_generated/text_bert_tok/target.vcb
+      sha256: 2480010ee04757fc36da0c6fa4d40d1f61cbc835c3b26705348d19a8aa49cafe
+      bucket: searchivarius-tech
+      endpoint: https://361b56e622a4eab97e3e763cb1ba206b.r2.cloudflarestorage.com
+      public_base_url: https://pub-b634586b6a4b40f8a7157b208dffd5f7.r2.dev
+  model1/giza_generated_text_bert_tok_orig/default:
+    kind: model1
+    backend: r2
+    files:
+    - target: derived_data/giza_generated/text_bert_tok.orig/output.Decoder.config
+      key: flexneuart-data/wikipedia_dpr_nq_sample/model1/giza_generated_text_bert_tok_orig/default/v1/c30ec58c644b2437d4c8c2f9c6d8ff7b7fd544e4c8cc7e548e0433f51ea8fe73/derived_data/giza_generated/text_bert_tok.orig/output.Decoder.config
+      sha256: c30ec58c644b2437d4c8c2f9c6d8ff7b7fd544e4c8cc7e548e0433f51ea8fe73
+      bucket: searchivarius-tech
+      endpoint: https://361b56e622a4eab97e3e763cb1ba206b.r2.cloudflarestorage.com
+      public_base_url: https://pub-b634586b6a4b40f8a7157b208dffd5f7.r2.dev
+    - target: derived_data/giza_generated/text_bert_tok.orig/output.gizacfg
+      key: flexneuart-data/wikipedia_dpr_nq_sample/model1/giza_generated_text_bert_tok_orig/default/v1/664a5991f0215d9fa3e793ed6d0a2b31a03734bb215f60d75e3891150e2ebbac/derived_data/giza_generated/text_bert_tok.orig/output.gizacfg
+      sha256: 664a5991f0215d9fa3e793ed6d0a2b31a03734bb215f60d75e3891150e2ebbac
+      bucket: searchivarius-tech
+      endpoint: https://361b56e622a4eab97e3e763cb1ba206b.r2.cloudflarestorage.com
+      public_base_url: https://pub-b634586b6a4b40f8a7157b208dffd5f7.r2.dev
+    - target: derived_data/giza_generated/text_bert_tok.orig/output.perp
+      key: flexneuart-data/wikipedia_dpr_nq_sample/model1/giza_generated_text_bert_tok_orig/default/v1/325df7aa862dc360b9710dee45d23921aa8aeabe362a25b9411b38d9416ac977/derived_data/giza_generated/text_bert_tok.orig/output.perp
+      sha256: 325df7aa862dc360b9710dee45d23921aa8aeabe362a25b9411b38d9416ac977
+      bucket: searchivarius-tech
+      endpoint: https://361b56e622a4eab97e3e763cb1ba206b.r2.cloudflarestorage.com
+      public_base_url: https://pub-b634586b6a4b40f8a7157b208dffd5f7.r2.dev
+    - target: derived_data/giza_generated/text_bert_tok.orig/output.t1.5
+      key: flexneuart-data/wikipedia_dpr_nq_sample/model1/giza_generated_text_bert_tok_orig/default/v1/af9ff3d0e6ebe6217d602a536e5138fe21c2c56ff624d0d697f3c5d6c74ac677/derived_data/giza_generated/text_bert_tok.orig/output.t1.5
+      sha256: af9ff3d0e6ebe6217d602a536e5138fe21c2c56ff624d0d697f3c5d6c74ac677
+      bucket: searchivarius-tech
+      endpoint: https://361b56e622a4eab97e3e763cb1ba206b.r2.cloudflarestorage.com
+      public_base_url: https://pub-b634586b6a4b40f8a7157b208dffd5f7.r2.dev
+    - target: derived_data/giza_generated/text_bert_tok.orig/source.vcb
+      key: flexneuart-data/wikipedia_dpr_nq_sample/model1/giza_generated_text_bert_tok_orig/default/v1/168a01529e617f9020a840a1ce87bd2bb5e935095ad95049af9ad56d3ecc82cf/derived_data/giza_generated/text_bert_tok.orig/source.vcb
+      sha256: 168a01529e617f9020a840a1ce87bd2bb5e935095ad95049af9ad56d3ecc82cf
+      bucket: searchivarius-tech
+      endpoint: https://361b56e622a4eab97e3e763cb1ba206b.r2.cloudflarestorage.com
+      public_base_url: https://pub-b634586b6a4b40f8a7157b208dffd5f7.r2.dev
+    - target: derived_data/giza_generated/text_bert_tok.orig/target.vcb
+      key: flexneuart-data/wikipedia_dpr_nq_sample/model1/giza_generated_text_bert_tok_orig/default/v1/2480010ee04757fc36da0c6fa4d40d1f61cbc835c3b26705348d19a8aa49cafe/derived_data/giza_generated/text_bert_tok.orig/target.vcb
+      sha256: 2480010ee04757fc36da0c6fa4d40d1f61cbc835c3b26705348d19a8aa49cafe
+      bucket: searchivarius-tech
+      endpoint: https://361b56e622a4eab97e3e763cb1ba206b.r2.cloudflarestorage.com
+      public_base_url: https://pub-b634586b6a4b40f8a7157b208dffd5f7.r2.dev
+  feature_model/ranklib/default:
+    kind: feature_model
+    backend: r2
+    files:
+    - target: exper_desc.best/models/bm25_ance.model
+      key: flexneuart-data/wikipedia_dpr_nq_sample/feature_model/ranklib/default/v1/f101f0d903cd26d824aa4eeebb50208302ab577b17377fca45ed3d62ea2b6fc2/exper_desc.best/models/bm25_ance.model
+      sha256: f101f0d903cd26d824aa4eeebb50208302ab577b17377fca45ed3d62ea2b6fc2
+      bucket: searchivarius-tech
+      endpoint: https://361b56e622a4eab97e3e763cb1ba206b.r2.cloudflarestorage.com
+      public_base_url: https://pub-b634586b6a4b40f8a7157b208dffd5f7.r2.dev
+    - target: exper_desc.best/models/bm25_model1.model
+      key: flexneuart-data/wikipedia_dpr_nq_sample/feature_model/ranklib/default/v1/fdcfd943ecc9f077624aeb172843d6cb9a85d71c04dfc5ecc40a57aaad8b7423/exper_desc.best/models/bm25_model1.model
+      sha256: fdcfd943ecc9f077624aeb172843d6cb9a85d71c04dfc5ecc40a57aaad8b7423
+      bucket: searchivarius-tech
+      endpoint: https://361b56e622a4eab97e3e763cb1ba206b.r2.cloudflarestorage.com
+      public_base_url: https://pub-b634586b6a4b40f8a7157b208dffd5f7.r2.dev
+    - target: exper_desc.best/models/one_feat.model
+      key: flexneuart-data/wikipedia_dpr_nq_sample/feature_model/ranklib/default/v1/f5693f08ebf337416a9a94d545de79ada67015a21ab4f0968dbafd53e983b037/exper_desc.best/models/one_feat.model
+      sha256: f5693f08ebf337416a9a94d545de79ada67015a21ab4f0968dbafd53e983b037
+      bucket: searchivarius-tech
+      endpoint: https://361b56e622a4eab97e3e763cb1ba206b.r2.cloudflarestorage.com
+      public_base_url: https://pub-b634586b6a4b40f8a7157b208dffd5f7.r2.dev
+  experiment_config/experiments/default:
+    kind: experiment_config
+    backend: r2
+    files:
+    - target: exper_desc.best/ance.json
+      key: flexneuart-data/wikipedia_dpr_nq_sample/experiment_config/experiments/default/v1/3ef9d8f718148abaafe0f4af81601df7c01711e081ecf0017997ede4beb705ae/exper_desc.best/ance.json
+      sha256: 3ef9d8f718148abaafe0f4af81601df7c01711e081ecf0017997ede4beb705ae
+      bucket: searchivarius-tech
+      endpoint: https://361b56e622a4eab97e3e763cb1ba206b.r2.cloudflarestorage.com
+      public_base_url: https://pub-b634586b6a4b40f8a7157b208dffd5f7.r2.dev
+    - target: exper_desc.best/avgembed.json
+      key: flexneuart-data/wikipedia_dpr_nq_sample/experiment_config/experiments/default/v1/36748a30c6a9beee50ab01f403c593647948606b6d122513835cc1e1dee6d5e5/exper_desc.best/avgembed.json
+      sha256: 36748a30c6a9beee50ab01f403c593647948606b6d122513835cc1e1dee6d5e5
+      bucket: searchivarius-tech
+      endpoint: https://361b56e622a4eab97e3e763cb1ba206b.r2.cloudflarestorage.com
+      public_base_url: https://pub-b634586b6a4b40f8a7157b208dffd5f7.r2.dev
+    - target: exper_desc.best/bm25.json
+      key: flexneuart-data/wikipedia_dpr_nq_sample/experiment_config/experiments/default/v1/3c2f02a96e19f25f6a4e8baf7349a825349ea3ac33e0ea9ffb9b4e6ef48c3dff/exper_desc.best/bm25.json
+      sha256: 3c2f02a96e19f25f6a4e8baf7349a825349ea3ac33e0ea9ffb9b4e6ef48c3dff
+      bucket: searchivarius-tech
+      endpoint: https://361b56e622a4eab97e3e763cb1ba206b.r2.cloudflarestorage.com
+      public_base_url: https://pub-b634586b6a4b40f8a7157b208dffd5f7.r2.dev
+    - target: exper_desc.best/bm25_ance.json
+      key: flexneuart-data/wikipedia_dpr_nq_sample/experiment_config/experiments/default/v1/19bd7cc0b8699543d3f8d0a93be2b1150686f522cb4d53f210ec377ee6e1803a/exper_desc.best/bm25_ance.json
+      sha256: 19bd7cc0b8699543d3f8d0a93be2b1150686f522cb4d53f210ec377ee6e1803a
+      bucket: searchivarius-tech
+      endpoint: https://361b56e622a4eab97e3e763cb1ba206b.r2.cloudflarestorage.com
+      public_base_url: https://pub-b634586b6a4b40f8a7157b208dffd5f7.r2.dev
+    - target: exper_desc.best/bm25_ance_exported_sparse.json
+      key: flexneuart-data/wikipedia_dpr_nq_sample/experiment_config/experiments/default/v1/765cbe36b1da6e7c983a82838600832c3f2589576948f6a39d1072696d0db7b1/exper_desc.best/bm25_ance_exported_sparse.json
+      sha256: 765cbe36b1da6e7c983a82838600832c3f2589576948f6a39d1072696d0db7b1
+      bucket: searchivarius-tech
+      endpoint: https://361b56e622a4eab97e3e763cb1ba206b.r2.cloudflarestorage.com
+      public_base_url: https://pub-b634586b6a4b40f8a7157b208dffd5f7.r2.dev
+    - target: exper_desc.best/bm25_avgembed.json
+      key: flexneuart-data/wikipedia_dpr_nq_sample/experiment_config/experiments/default/v1/4095b004558c431a664f2d8c5e4ac7c9a42559f5c46fb4f0376b9a8b0024d8a3/exper_desc.best/bm25_avgembed.json
+      sha256: 4095b004558c431a664f2d8c5e4ac7c9a42559f5c46fb4f0376b9a8b0024d8a3
+      bucket: searchivarius-tech
+      endpoint: https://361b56e622a4eab97e3e763cb1ba206b.r2.cloudflarestorage.com
+      public_base_url: https://pub-b634586b6a4b40f8a7157b208dffd5f7.r2.dev
+    - target: exper_desc.best/bm25_cedr8080.json
+      key: flexneuart-data/wikipedia_dpr_nq_sample/experiment_config/experiments/default/v1/00e8c39d9c38ceb6570a6ac397a7e34daec51fd50554d3ad9e1a990a72c49937/exper_desc.best/bm25_cedr8080.json
+      sha256: 00e8c39d9c38ceb6570a6ac397a7e34daec51fd50554d3ad9e1a990a72c49937
+      bucket: searchivarius-tech
+      endpoint: https://361b56e622a4eab97e3e763cb1ba206b.r2.cloudflarestorage.com
+      public_base_url: https://pub-b634586b6a4b40f8a7157b208dffd5f7.r2.dev
+    - target: exper_desc.best/bm25_model1.json
+      key: flexneuart-data/wikipedia_dpr_nq_sample/experiment_config/experiments/default/v1/50de3f8969d7500da4f165a66d1fc571a4036ed275f8fc1944d37643602527cb/exper_desc.best/bm25_model1.json
+      sha256: 50de3f8969d7500da4f165a66d1fc571a4036ed275f8fc1944d37643602527cb
+      bucket: searchivarius-tech
+      endpoint: https://361b56e622a4eab97e3e763cb1ba206b.r2.cloudflarestorage.com
+      public_base_url: https://pub-b634586b6a4b40f8a7157b208dffd5f7.r2.dev
+    - target: exper_desc.best/bm25_model1_from_qrels.json
+      key: flexneuart-data/wikipedia_dpr_nq_sample/experiment_config/experiments/default/v1/9867828706e99f8e39c229c7cd5aa229a2c867ce7b312af4b9a5323d8b4de003/exper_desc.best/bm25_model1_from_qrels.json
+      sha256: 9867828706e99f8e39c229c7cd5aa229a2c867ce7b312af4b9a5323d8b4de003
+      bucket: searchivarius-tech
+      endpoint: https://361b56e622a4eab97e3e763cb1ba206b.r2.cloudflarestorage.com
+      public_base_url: https://pub-b634586b6a4b40f8a7157b208dffd5f7.r2.dev
+    - target: exper_desc.best/bm25_test_interm.json
+      key: flexneuart-data/wikipedia_dpr_nq_sample/experiment_config/experiments/default/v1/55d9dafe42f6a0e32fa8488797bb8aaf6ab549977d44bc04f9a08e46da225300/exper_desc.best/bm25_test_interm.json
+      sha256: 55d9dafe42f6a0e32fa8488797bb8aaf6ab549977d44bc04f9a08e46da225300
+      bucket: searchivarius-tech
+      endpoint: https://361b56e622a4eab97e3e763cb1ba206b.r2.cloudflarestorage.com
+      public_base_url: https://pub-b634586b6a4b40f8a7157b208dffd5f7.r2.dev
+    - target: exper_desc.best/cedr8080.json
+      key: flexneuart-data/wikipedia_dpr_nq_sample/experiment_config/experiments/default/v1/1a91e62705590de955eff90ae18e3ab38a482d81a5042813d026fe3a88e93662/exper_desc.best/cedr8080.json
+      sha256: 1a91e62705590de955eff90ae18e3ab38a482d81a5042813d026fe3a88e93662
+      bucket: searchivarius-tech
+      endpoint: https://361b56e622a4eab97e3e763cb1ba206b.r2.cloudflarestorage.com
+      public_base_url: https://pub-b634586b6a4b40f8a7157b208dffd5f7.r2.dev
+    - target: exper_desc.best/extractors/ance.json
+      key: flexneuart-data/wikipedia_dpr_nq_sample/experiment_config/experiments/default/v1/a490534caefc35365be74fa1bd6a54fbc02b24625a5074436edeee5ea2b53462/exper_desc.best/extractors/ance.json
+      sha256: a490534caefc35365be74fa1bd6a54fbc02b24625a5074436edeee5ea2b53462
+      bucket: searchivarius-tech
+      endpoint: https://361b56e622a4eab97e3e763cb1ba206b.r2.cloudflarestorage.com
+      public_base_url: https://pub-b634586b6a4b40f8a7157b208dffd5f7.r2.dev
+    - target: exper_desc.best/extractors/avgembed.json
+      key: flexneuart-data/wikipedia_dpr_nq_sample/experiment_config/experiments/default/v1/5260edb8f45deeebda94efdf026e0ee79a4d92c7fd8ee89c18374c4da869e4e7/exper_desc.best/extractors/avgembed.json
+      sha256: 5260edb8f45deeebda94efdf026e0ee79a4d92c7fd8ee89c18374c4da869e4e7
+      bucket: searchivarius-tech
+      endpoint: https://361b56e622a4eab97e3e763cb1ba206b.r2.cloudflarestorage.com
+      public_base_url: https://pub-b634586b6a4b40f8a7157b208dffd5f7.r2.dev
+    - target: exper_desc.best/extractors/bm25.json
+      key: flexneuart-data/wikipedia_dpr_nq_sample/experiment_config/experiments/default/v1/bf0705bb534d8b3d8fcf1c25438fab2875267a118add425962137a1f1662c783/exper_desc.best/extractors/bm25.json
+      sha256: bf0705bb534d8b3d8fcf1c25438fab2875267a118add425962137a1f1662c783
+      bucket: searchivarius-tech
+      endpoint: https://361b56e622a4eab97e3e763cb1ba206b.r2.cloudflarestorage.com
+      public_base_url: https://pub-b634586b6a4b40f8a7157b208dffd5f7.r2.dev
+    - target: exper_desc.best/extractors/bm25=text+model1=text_bert_tok+lambda=0.3+probSelfTran=0.35.json
+      key: flexneuart-data/wikipedia_dpr_nq_sample/experiment_config/experiments/default/v1/e5db0a74094c743846d8ea4fed1649c41f0ea91be96b27c68d18205ffbc69515/exper_desc.best/extractors/bm25=text+model1=text_bert_tok+lambda=0.3+probSelfTran=0.35.json
+      sha256: e5db0a74094c743846d8ea4fed1649c41f0ea91be96b27c68d18205ffbc69515
+      bucket: searchivarius-tech
+      endpoint: https://361b56e622a4eab97e3e763cb1ba206b.r2.cloudflarestorage.com
+      public_base_url: https://pub-b634586b6a4b40f8a7157b208dffd5f7.r2.dev
+    - target: exper_desc.best/extractors/bm25=text+model1=text_bert_tok+lambda=0.3+probSelfTran=0.35_from_qrels.json
+      key: flexneuart-data/wikipedia_dpr_nq_sample/experiment_config/experiments/default/v1/d734fafa57eaa69123bf313de186153f3bffbf08dbc15ab96066160186ae39af/exper_desc.best/extractors/bm25=text+model1=text_bert_tok+lambda=0.3+probSelfTran=0.35_from_qrels.json
+      sha256: d734fafa57eaa69123bf313de186153f3bffbf08dbc15ab96066160186ae39af
+      bucket: searchivarius-tech
+      endpoint: https://361b56e622a4eab97e3e763cb1ba206b.r2.cloudflarestorage.com
+      public_base_url: https://pub-b634586b6a4b40f8a7157b208dffd5f7.r2.dev
+    - target: exper_desc.best/extractors/bm25_ance.json
+      key: flexneuart-data/wikipedia_dpr_nq_sample/experiment_config/experiments/default/v1/291add82b084ade67a9133e168fc5c2352a10d5ba327c7ad2e3e5ed2d17bad86/exper_desc.best/extractors/bm25_ance.json
+      sha256: 291add82b084ade67a9133e168fc5c2352a10d5ba327c7ad2e3e5ed2d17bad86
+      bucket: searchivarius-tech
+      endpoint: https://361b56e622a4eab97e3e763cb1ba206b.r2.cloudflarestorage.com
+      public_base_url: https://pub-b634586b6a4b40f8a7157b208dffd5f7.r2.dev
+    - target: exper_desc.best/extractors/bm25_ance_exported_sparse.json
+      key: flexneuart-data/wikipedia_dpr_nq_sample/experiment_config/experiments/default/v1/ffecccd5d10a6bc07cec896b0dde3abb968ee99c66323c4a026ade0b3684cc87/exper_desc.best/extractors/bm25_ance_exported_sparse.json
+      sha256: ffecccd5d10a6bc07cec896b0dde3abb968ee99c66323c4a026ade0b3684cc87
+      bucket: searchivarius-tech
+      endpoint: https://361b56e622a4eab97e3e763cb1ba206b.r2.cloudflarestorage.com
+      public_base_url: https://pub-b634586b6a4b40f8a7157b208dffd5f7.r2.dev
+    - target: exper_desc.best/extractors/bm25_avgembed.json
+      key: flexneuart-data/wikipedia_dpr_nq_sample/experiment_config/experiments/default/v1/f005035f785a273d0411dd2c74884e1b54f48a3ed0a75d863b8d103cd71e3365/exper_desc.best/extractors/bm25_avgembed.json
+      sha256: f005035f785a273d0411dd2c74884e1b54f48a3ed0a75d863b8d103cd71e3365
+      bucket: searchivarius-tech
+      endpoint: https://361b56e622a4eab97e3e763cb1ba206b.r2.cloudflarestorage.com
+      public_base_url: https://pub-b634586b6a4b40f8a7157b208dffd5f7.r2.dev
+    - target: exper_desc.best/extractors/bm25_cedr8080.json
+      key: flexneuart-data/wikipedia_dpr_nq_sample/experiment_config/experiments/default/v1/bc160c2efc51474bfc60cbc2a5ead36cabf73d35391e6ac99e4142b042d81444/exper_desc.best/extractors/bm25_cedr8080.json
+      sha256: bc160c2efc51474bfc60cbc2a5ead36cabf73d35391e6ac99e4142b042d81444
+      bucket: searchivarius-tech
+      endpoint: https://361b56e622a4eab97e3e763cb1ba206b.r2.cloudflarestorage.com
+      public_base_url: https://pub-b634586b6a4b40f8a7157b208dffd5f7.r2.dev
+    - target: exper_desc.best/extractors/cedr8080.json
+      key: flexneuart-data/wikipedia_dpr_nq_sample/experiment_config/experiments/default/v1/ee675bf9255dba86c866472b55652943ca143fedb934f0f88d3e131ad773294d/exper_desc.best/extractors/cedr8080.json
+      sha256: ee675bf9255dba86c866472b55652943ca143fedb934f0f88d3e131ad773294d
+      bucket: searchivarius-tech
+      endpoint: https://361b56e622a4eab97e3e763cb1ba206b.r2.cloudflarestorage.com
+      public_base_url: https://pub-b634586b6a4b40f8a7157b208dffd5f7.r2.dev
+    - target: exper_desc.best/lucene.json
+      key: flexneuart-data/wikipedia_dpr_nq_sample/experiment_config/experiments/default/v1/2f79c07133f5fae49c6de482672f78c887bd4b0a2584d403730331eb74b03245/exper_desc.best/lucene.json
+      sha256: 2f79c07133f5fae49c6de482672f78c887bd4b0a2584d403730331eb74b03245
+      bucket: searchivarius-tech
+      endpoint: https://361b56e622a4eab97e3e763cb1ba206b.r2.cloudflarestorage.com
+      public_base_url: https://pub-b634586b6a4b40f8a7157b208dffd5f7.r2.dev
+    - target: exper_desc.best/nmslib/ance/cand_prov.json
+      key: flexneuart-data/wikipedia_dpr_nq_sample/experiment_config/experiments/default/v1/b3380555ff069cdb65921acc6fe1f204c7a5acec1c7eb0465db65d74636f101b/exper_desc.best/nmslib/ance/cand_prov.json
+      sha256: b3380555ff069cdb65921acc6fe1f204c7a5acec1c7eb0465db65d74636f101b
+      bucket: searchivarius-tech
+      endpoint: https://361b56e622a4eab97e3e763cb1ba206b.r2.cloudflarestorage.com
+      public_base_url: https://pub-b634586b6a4b40f8a7157b208dffd5f7.r2.dev
+    - target: exper_desc.best/nmslib/ance/fusion_weights
+      key: flexneuart-data/wikipedia_dpr_nq_sample/experiment_config/experiments/default/v1/a64bbe26b0d2fc47473ad14284dc6f2148305948a3ad360859c97f07a109b5c5/exper_desc.best/nmslib/ance/fusion_weights
+      sha256: a64bbe26b0d2fc47473ad14284dc6f2148305948a3ad360859c97f07a109b5c5
+      bucket: searchivarius-tech
+      endpoint: https://361b56e622a4eab97e3e763cb1ba206b.r2.cloudflarestorage.com
+      public_base_url: https://pub-b634586b6a4b40f8a7157b208dffd5f7.r2.dev
+    - target: exper_desc.best/nmslib/bm25_ance/cand_prov.json
+      key: flexneuart-data/wikipedia_dpr_nq_sample/experiment_config/experiments/default/v1/ba03d2662a8663d8b3ddcd5c46b1b87ef1421f3a509d063b6adb910ceb8d839a/exper_desc.best/nmslib/bm25_ance/cand_prov.json
+      sha256: ba03d2662a8663d8b3ddcd5c46b1b87ef1421f3a509d063b6adb910ceb8d839a
+      bucket: searchivarius-tech
+      endpoint: https://361b56e622a4eab97e3e763cb1ba206b.r2.cloudflarestorage.com
+      public_base_url: https://pub-b634586b6a4b40f8a7157b208dffd5f7.r2.dev
+    - target: exper_desc.best/nmslib/bm25_ance/fusion_weights
+      key: flexneuart-data/wikipedia_dpr_nq_sample/experiment_config/experiments/default/v1/4f7db2486903ffeca0df2474fe6c20a4802c9bb6cd1259cd7fd789ea1a231806/exper_desc.best/nmslib/bm25_ance/fusion_weights
+      sha256: 4f7db2486903ffeca0df2474fe6c20a4802c9bb6cd1259cd7fd789ea1a231806
+      bucket: searchivarius-tech
+      endpoint: https://361b56e622a4eab97e3e763cb1ba206b.r2.cloudflarestorage.com
+      public_base_url: https://pub-b634586b6a4b40f8a7157b208dffd5f7.r2.dev
+    - target: exper_desc.best/nmslib/bm25_ance_interleaved/cand_prov.json
+      key: flexneuart-data/wikipedia_dpr_nq_sample/experiment_config/experiments/default/v1/2196b184dc4ceb37c8a3d07ae2021a59244ce26b4607fdae45bf9af9b6047347/exper_desc.best/nmslib/bm25_ance_interleaved/cand_prov.json
+      sha256: 2196b184dc4ceb37c8a3d07ae2021a59244ce26b4607fdae45bf9af9b6047347
+      bucket: searchivarius-tech
+      endpoint: https://361b56e622a4eab97e3e763cb1ba206b.r2.cloudflarestorage.com
+      public_base_url: https://pub-b634586b6a4b40f8a7157b208dffd5f7.r2.dev
+    - target: exper_desc.best/nmslib/bm25_avgembed/cand_prov.json
+      key: flexneuart-data/wikipedia_dpr_nq_sample/experiment_config/experiments/default/v1/bfc94c237030a21014661f2a64ffc9313dd67cf1f98ddb4187df9c55bec0a2a6/exper_desc.best/nmslib/bm25_avgembed/cand_prov.json
+      sha256: bfc94c237030a21014661f2a64ffc9313dd67cf1f98ddb4187df9c55bec0a2a6
+      bucket: searchivarius-tech
+      endpoint: https://361b56e622a4eab97e3e763cb1ba206b.r2.cloudflarestorage.com
+      public_base_url: https://pub-b634586b6a4b40f8a7157b208dffd5f7.r2.dev
+    - target: exper_desc.best/nmslib/bm25_avgembed/fusion_weights
+      key: flexneuart-data/wikipedia_dpr_nq_sample/experiment_config/experiments/default/v1/9cd027f02c33f18ec9840d0c091a34784afbf49cf09817012c41a342107d19a6/exper_desc.best/nmslib/bm25_avgembed/fusion_weights
+      sha256: 9cd027f02c33f18ec9840d0c091a34784afbf49cf09817012c41a342107d19a6
+      bucket: searchivarius-tech
+      endpoint: https://361b56e622a4eab97e3e763cb1ba206b.r2.cloudflarestorage.com
+      public_base_url: https://pub-b634586b6a4b40f8a7157b208dffd5f7.r2.dev
+    - target: exper_desc.best/nmslib_ance.json
+      key: flexneuart-data/wikipedia_dpr_nq_sample/experiment_config/experiments/default/v1/2882e04ac52dd86781a166f78cf72a04ec1901d1965298c0d646e3613ca56ece/exper_desc.best/nmslib_ance.json
+      sha256: 2882e04ac52dd86781a166f78cf72a04ec1901d1965298c0d646e3613ca56ece
+      bucket: searchivarius-tech
+      endpoint: https://361b56e622a4eab97e3e763cb1ba206b.r2.cloudflarestorage.com
+      public_base_url: https://pub-b634586b6a4b40f8a7157b208dffd5f7.r2.dev
+    - target: exper_desc.best/nmslib_bm25_ance.json
+      key: flexneuart-data/wikipedia_dpr_nq_sample/experiment_config/experiments/default/v1/77a3b5040323fc76c16fceab8fcfe5878f8aefbf550db8605ec35e827d33f3dd/exper_desc.best/nmslib_bm25_ance.json
+      sha256: 77a3b5040323fc76c16fceab8fcfe5878f8aefbf550db8605ec35e827d33f3dd
+      bucket: searchivarius-tech
+      endpoint: https://361b56e622a4eab97e3e763cb1ba206b.r2.cloudflarestorage.com
+      public_base_url: https://pub-b634586b6a4b40f8a7157b208dffd5f7.r2.dev
+    - target: exper_desc.best/nmslib_bm25_ance_interleaved.json
+      key: flexneuart-data/wikipedia_dpr_nq_sample/experiment_config/experiments/default/v1/719e66b767ac82bb98895dadeafe2f7e174922e58baa5621d82871bb8c103a86/exper_desc.best/nmslib_bm25_ance_interleaved.json
+      sha256: 719e66b767ac82bb98895dadeafe2f7e174922e58baa5621d82871bb8c103a86
+      bucket: searchivarius-tech
+      endpoint: https://361b56e622a4eab97e3e763cb1ba206b.r2.cloudflarestorage.com
+      public_base_url: https://pub-b634586b6a4b40f8a7157b208dffd5f7.r2.dev
+    - target: exper_desc.best/nmslib_bm25_avgembed.json
+      key: flexneuart-data/wikipedia_dpr_nq_sample/experiment_config/experiments/default/v1/2f269409955df007cb5992b016c93e3b1687dde549d4c71b410510db83ca4186/exper_desc.best/nmslib_bm25_avgembed.json
+      sha256: 2f269409955df007cb5992b016c93e3b1687dde549d4c71b410510db83ca4186
+      bucket: searchivarius-tech
+      endpoint: https://361b56e622a4eab97e3e763cb1ba206b.r2.cloudflarestorage.com
+      public_base_url: https://pub-b634586b6a4b40f8a7157b208dffd5f7.r2.dev
+  experiment_config/neural_configs/default:
+    kind: experiment_config
+    backend: r2
+    files:
+    - target: model_conf/vanilla_bert.json
+      key: flexneuart-data/wikipedia_dpr_nq_sample/experiment_config/neural_configs/default/v1/f08d07b5dfed2f0047f4d1001d6dc885a4abe2a365f375a10c9274b6dd97fd8d/model_conf/vanilla_bert.json
+      sha256: f08d07b5dfed2f0047f4d1001d6dc885a4abe2a365f375a10c9274b6dd97fd8d
+      bucket: searchivarius-tech
+      endpoint: https://361b56e622a4eab97e3e763cb1ba206b.r2.cloudflarestorage.com
+      public_base_url: https://pub-b634586b6a4b40f8a7157b208dffd5f7.r2.dev
+    - target: model_conf/vanilla_bert_with_scores.json
+      key: flexneuart-data/wikipedia_dpr_nq_sample/experiment_config/neural_configs/default/v1/b21199048a029e6c78e7f13910ef7651188fe92cd1226dd762c045a77ce84c01/model_conf/vanilla_bert_with_scores.json
+      sha256: b21199048a029e6c78e7f13910ef7651188fe92cd1226dd762c045a77ce84c01
+      bucket: searchivarius-tech
+      endpoint: https://361b56e622a4eab97e3e763cb1ba206b.r2.cloudflarestorage.com
+      public_base_url: https://pub-b634586b6a4b40f8a7157b208dffd5f7.r2.dev
+    - target: model_conf/vanilla_tiny_bert.json
+      key: flexneuart-data/wikipedia_dpr_nq_sample/experiment_config/neural_configs/default/v1/350dfc47caf9e12611170084c18229a52abf8803ae92f8f21702dd20fc9add4d/model_conf/vanilla_tiny_bert.json
+      sha256: 350dfc47caf9e12611170084c18229a52abf8803ae92f8f21702dd20fc9add4d
+      bucket: searchivarius-tech
+      endpoint: https://361b56e622a4eab97e3e763cb1ba206b.r2.cloudflarestorage.com
+      public_base_url: https://pub-b634586b6a4b40f8a7157b208dffd5f7.r2.dev
+  lucene_index/lucene_index/default:
+    kind: lucene_index
+    backend: r2
+    files:
+    - target: lucene_index/_0.cfe
+      key: flexneuart-data/wikipedia_dpr_nq_sample/lucene_index/lucene_index/default/v1/7e1177dbaa1bc760d8346b5a445207989399ae20cc4c426c5e2ddd48d8962bd4/lucene_index/_0.cfe
+      sha256: 7e1177dbaa1bc760d8346b5a445207989399ae20cc4c426c5e2ddd48d8962bd4
+      bucket: searchivarius-tech
+      endpoint: https://361b56e622a4eab97e3e763cb1ba206b.r2.cloudflarestorage.com
+      public_base_url: https://pub-b634586b6a4b40f8a7157b208dffd5f7.r2.dev
+    - target: lucene_index/_0.cfs
+      key: flexneuart-data/wikipedia_dpr_nq_sample/lucene_index/lucene_index/default/v1/9dfa3fc89104c4195948aff803c852ce546d574348708fff4a4384354f96a57c/lucene_index/_0.cfs
+      sha256: 9dfa3fc89104c4195948aff803c852ce546d574348708fff4a4384354f96a57c
+      bucket: searchivarius-tech
+      endpoint: https://361b56e622a4eab97e3e763cb1ba206b.r2.cloudflarestorage.com
+      public_base_url: https://pub-b634586b6a4b40f8a7157b208dffd5f7.r2.dev
+    - target: lucene_index/_0.si
+      key: flexneuart-data/wikipedia_dpr_nq_sample/lucene_index/lucene_index/default/v1/590a12eb4e144aad6eba45ec6c45d0cd390da7a544a902a76fa3fb42ebab707a/lucene_index/_0.si
+      sha256: 590a12eb4e144aad6eba45ec6c45d0cd390da7a544a902a76fa3fb42ebab707a
+      bucket: searchivarius-tech
+      endpoint: https://361b56e622a4eab97e3e763cb1ba206b.r2.cloudflarestorage.com
+      public_base_url: https://pub-b634586b6a4b40f8a7157b208dffd5f7.r2.dev
+    - target: lucene_index/segments_1
+      key: flexneuart-data/wikipedia_dpr_nq_sample/lucene_index/lucene_index/default/v1/2be280c37a5a7a8b135982cec54a722c9b452d4eeec654f180040c5d530ebe0f/lucene_index/segments_1
+      sha256: 2be280c37a5a7a8b135982cec54a722c9b452d4eeec654f180040c5d530ebe0f
+      bucket: searchivarius-tech
+      endpoint: https://361b56e622a4eab97e3e763cb1ba206b.r2.cloudflarestorage.com
+      public_base_url: https://pub-b634586b6a4b40f8a7157b208dffd5f7.r2.dev
+    target: lucene_index
+  neural_model/tiny_bert_mps_2026_12_08_02AC87D4_02D6_4C26_A006_EE75AAAFA76F/default:
+    kind: neural_model
+    backend: r2
+    files:
+    - target: derived_data/ir_models/vanilla_bert/tiny-bert-mps-2026-12-08-02AC87D4-02D6-4C26-A006-EE75AAAFA76F/0/model.best
+      key: flexneuart-data/wikipedia_dpr_nq_sample/neural_model/tiny_bert_mps_2026_12_08_02AC87D4_02D6_4C26_A006_EE75AAAFA76F/default/v1/e4d55d42f3721b1d735a89e6066452bb5012108b0b7a6bcf63d8808289fefc46/derived_data/ir_models/vanilla_bert/tiny-bert-mps-2026-12-08-02AC87D4-02D6-4C26-A006-EE75AAAFA76F/0/model.best
+      sha256: e4d55d42f3721b1d735a89e6066452bb5012108b0b7a6bcf63d8808289fefc46
+      bucket: searchivarius-tech
+      endpoint: https://361b56e622a4eab97e3e763cb1ba206b.r2.cloudflarestorage.com
+      public_base_url: https://pub-b634586b6a4b40f8a7157b208dffd5f7.r2.dev
+    - target: derived_data/ir_models/vanilla_bert/tiny-bert-mps-2026-12-08-02AC87D4-02D6-4C26-A006-EE75AAAFA76F/0/train_stat.json
+      key: flexneuart-data/wikipedia_dpr_nq_sample/neural_model/tiny_bert_mps_2026_12_08_02AC87D4_02D6_4C26_A006_EE75AAAFA76F/default/v1/1ebce5f05e9e90c58b84bf53fa4e01fb9e5094d3535a743439b1abe0bd4d34e8/derived_data/ir_models/vanilla_bert/tiny-bert-mps-2026-12-08-02AC87D4-02D6-4C26-A006-EE75AAAFA76F/0/train_stat.json
+      sha256: 1ebce5f05e9e90c58b84bf53fa4e01fb9e5094d3535a743439b1abe0bd4d34e8
+      bucket: searchivarius-tech
+      endpoint: https://361b56e622a4eab97e3e763cb1ba206b.r2.cloudflarestorage.com
+      public_base_url: https://pub-b634586b6a4b40f8a7157b208dffd5f7.r2.dev
+    - target: derived_data/ir_models/vanilla_bert/tiny-bert-mps-2026-12-08-02AC87D4-02D6-4C26-A006-EE75AAAFA76F/0/vanilla_tiny_bert.json
+      key: flexneuart-data/wikipedia_dpr_nq_sample/neural_model/tiny_bert_mps_2026_12_08_02AC87D4_02D6_4C26_A006_EE75AAAFA76F/default/v1/350dfc47caf9e12611170084c18229a52abf8803ae92f8f21702dd20fc9add4d/derived_data/ir_models/vanilla_bert/tiny-bert-mps-2026-12-08-02AC87D4-02D6-4C26-A006-EE75AAAFA76F/0/vanilla_tiny_bert.json
+      sha256: 350dfc47caf9e12611170084c18229a52abf8803ae92f8f21702dd20fc9add4d
+      bucket: searchivarius-tech
+      endpoint: https://361b56e622a4eab97e3e763cb1ba206b.r2.cloudflarestorage.com
+      public_base_url: https://pub-b634586b6a4b40f8a7157b208dffd5f7.r2.dev
+  queries/questions/bitext:
+    kind: queries
+    backend: huggingface
+    files:
+    - configuration: questions
+      split: bitext
+      file: data/questions/bitext.jsonl.gz
+      sha256: 5a857c2bdbc11136c87aa7b0f07c6c40eda41003252bd3fa6151101ebf9e01d8
+      target: input_data/bitext/QuestionFields.jsonl
+      fields:
+      - query_id
+      - text_raw
+      - text
+      - text_bert_tok
+      repo: searchivarius-tech/wikipedia_dpr_nq_sample
+      revision: 58c57759a8c4e01caa3194f21e58e44e1bae0c88
+  qrels/judgments/bitext:
+    kind: qrels
+    backend: huggingface
+    files:
+    - configuration: judgments
+      split: bitext
+      file: data/judgments/bitext.jsonl.gz
+      sha256: 01052fd5a97b9dc762a359863c27d8d105057b51d3786cd95a21797d28ce7583
+      target: input_data/bitext/qrels.txt
+      repo: searchivarius-tech/wikipedia_dpr_nq_sample
+      revision: 58c57759a8c4e01caa3194f21e58e44e1bae0c88
+  queries/questions/dev:
+    kind: queries
+    backend: huggingface
+    files:
+    - configuration: queries
+      split: dev
+      file: data/queries/dev.jsonl.gz
+      sha256: 16401a41ef26871130f6cdf381047a6f207bc7c3558bed827b5062ead059c9ac
+      target: input_data/dev/QuestionFields.jsonl
+      fields:
+      - query_id
+      - text_raw
+      - text
+      - text_bert_tok
+      repo: searchivarius-tech/wikipedia_dpr_nq_sample
+      revision: 58c57759a8c4e01caa3194f21e58e44e1bae0c88
+  qrels/judgments/dev:
+    kind: qrels
+    backend: huggingface
+    files:
+    - configuration: qrels
+      split: dev
+      file: data/qrels/dev.jsonl.gz
+      sha256: acdee45c6639aa5dac17908f2abdcc3f228c3a9ab719ed0528a2c5c381f61a09
+      target: input_data/dev/qrels.txt
+      repo: searchivarius-tech/wikipedia_dpr_nq_sample
+      revision: 58c57759a8c4e01caa3194f21e58e44e1bae0c88
+  queries/questions/dev_official:
+    kind: queries
+    backend: huggingface
+    files:
+    - configuration: questions
+      split: dev_official
+      file: data/questions/dev_official.jsonl.gz
+      sha256: 2cc439c7d22eb5df820c842b8be8601589b2056d31e350a9abfe7d2fce334574
+      target: input_data/dev_official/QuestionFields.jsonl
+      fields:
+      - query_id
+      - text_raw
+      - text
+      - text_bert_tok
+      repo: searchivarius-tech/wikipedia_dpr_nq_sample
+      revision: 58c57759a8c4e01caa3194f21e58e44e1bae0c88
+  qrels/judgments/dev_official:
+    kind: qrels
+    backend: huggingface
+    files:
+    - configuration: judgments
+      split: dev_official
+      file: data/judgments/dev_official.jsonl.gz
+      sha256: 86411abf46a8e946e63742cd792921c86a008730636dee4053a8e0d4252aa09c
+      target: input_data/dev_official/qrels.txt
+      repo: searchivarius-tech/wikipedia_dpr_nq_sample
+      revision: 58c57759a8c4e01caa3194f21e58e44e1bae0c88
+  documents/passages/pass_sample:
+    kind: documents
+    backend: huggingface
+    files:
+    - configuration: documents
+      split: pass_sample
+      file: data/documents/pass_sample.jsonl.gz
+      sha256: 8749a55b8a8246931ed0583622062c274c58eba12a4ee5c716c549040f46214a
+      target: input_data/pass_sample/AnswerFields.jsonl.gz
+      fields:
+      - doc_id
+      - text_raw
+      - text
+      - text_bert_tok
+      - text_unlemm
+      - title_unlemm
+      repo: searchivarius-tech/wikipedia_dpr_nq_sample
+      revision: 58c57759a8c4e01caa3194f21e58e44e1bae0c88
+  queries/questions/train_fusion:
+    kind: queries
+    backend: huggingface
+    files:
+    - configuration: questions
+      split: train_fusion
+      file: data/questions/train_fusion.jsonl.gz
+      sha256: 88ade7059f9f8cb72760c2d15ae511d28c25a4e33798f306ea12ca0bacc4e688
+      target: input_data/train_fusion/QuestionFields.jsonl
+      fields:
+      - query_id
+      - text_raw
+      - text
+      - text_bert_tok
+      repo: searchivarius-tech/wikipedia_dpr_nq_sample
+      revision: 58c57759a8c4e01caa3194f21e58e44e1bae0c88
+  qrels/judgments/train_fusion:
+    kind: qrels
+    backend: huggingface
+    files:
+    - configuration: judgments
+      split: train_fusion
+      file: data/judgments/train_fusion.jsonl.gz
+      sha256: 60b71ad668a54e624996834b5faddfe2157caa7c96b9c555c56138dca7ad4e7e
+      target: input_data/train_fusion/qrels.txt
+      repo: searchivarius-tech/wikipedia_dpr_nq_sample
+      revision: 58c57759a8c4e01caa3194f21e58e44e1bae0c88
+  runs/bm25_100/dev:
+    kind: runs
+    backend: huggingface
+    files:
+    - configuration: bm25_100
+      split: dev
+      file: data/bm25_100/dev.jsonl.gz
+      sha256: 14358ec7f121db36f1af6a9cdaf8c1a1a692009f7867a57ba3d84dee226006e5
+      target: derived_data/trec_runs_cached/bm25/dev/run_100.bz2
+      repo: searchivarius-tech/wikipedia_dpr_nq_sample
+      revision: 58c57759a8c4e01caa3194f21e58e44e1bae0c88
+  runs/bm25_100/dev_official:
+    kind: runs
+    backend: huggingface
+    files:
+    - configuration: bm25_100
+      split: dev_official
+      file: data/bm25_100/dev_official.jsonl.gz
+      sha256: bcdb3d6f4f055b4455dd59b97732d60b7200a0226b22dc756816044239a83764
+      target: derived_data/trec_runs_cached/bm25/dev_official/run_100.bz2
+      repo: searchivarius-tech/wikipedia_dpr_nq_sample
+      revision: 58c57759a8c4e01caa3194f21e58e44e1bae0c88
+  runs/bm25_100/train_fusion:
+    kind: runs
+    backend: huggingface
+    files:
+    - configuration: bm25_100
+      split: train_fusion
+      file: data/bm25_100/train_fusion.jsonl.gz
+      sha256: 2a307ead9fc818c77a741a92784a41b6ad55b8e2ec0d6803f9b0963b163bdcdd
+      target: derived_data/trec_runs_cached/bm25/train_fusion/run_100.bz2
+      repo: searchivarius-tech/wikipedia_dpr_nq_sample
+      revision: 58c57759a8c4e01caa3194f21e58e44e1bae0c88
+  runs/bm25_model1_100/dev:
+    kind: runs
+    backend: huggingface
+    files:
+    - configuration: bm25_model1_100
+      split: dev
+      file: data/bm25_model1_100/dev.jsonl.gz
+      sha256: 2a614a953a71fab4f6b97bf882347c89db72d5a0da48412d1988b1c48cb6d13b
+      target: derived_data/trec_runs_cached/bm25_model1/dev/run_100.bz2
+      repo: searchivarius-tech/wikipedia_dpr_nq_sample
+      revision: 58c57759a8c4e01caa3194f21e58e44e1bae0c88
+  runs/bm25_model1_100/dev_official:
+    kind: runs
+    backend: huggingface
+    files:
+    - configuration: bm25_model1_100
+      split: dev_official
+      file: data/bm25_model1_100/dev_official.jsonl.gz
+      sha256: 218abb53d3ad07da75240bcbfb21152fc4545037d8691301f24667078c3e2b9d
+      target: derived_data/trec_runs_cached/bm25_model1/dev_official/run_100.bz2
+      repo: searchivarius-tech/wikipedia_dpr_nq_sample
+      revision: 58c57759a8c4e01caa3194f21e58e44e1bae0c88
+  runs/bm25_model1_100/train_fusion:
+    kind: runs
+    backend: huggingface
+    files:
+    - configuration: bm25_model1_100
+      split: train_fusion
+      file: data/bm25_model1_100/train_fusion.jsonl.gz
+      sha256: 09b860a6c5b59262c94ddd002aba5025a6c23e7c72dd14e5b6446e205cfecf51
+      target: derived_data/trec_runs_cached/bm25_model1/train_fusion/run_100.bz2
+      repo: searchivarius-tech/wikipedia_dpr_nq_sample
+      revision: 58c57759a8c4e01caa3194f21e58e44e1bae0c88
+  training_text/cedr_text_raw_documents/export:
+    kind: training_text
+    backend: huggingface
+    files:
+    - configuration: cedr_text_raw_documents
+      split: export
+      file: data/cedr_text_raw_documents/export.jsonl.gz
+      sha256: 4bbe4a36bc509089a59aebf73459ef8cfb891e0a5256a120e149e2413c2979d5
+      target: derived_data/cedr_train/text_raw/data_docs.tsv
+      repo: searchivarius-tech/wikipedia_dpr_nq_sample
+      revision: 58c57759a8c4e01caa3194f21e58e44e1bae0c88
+  training_text/cedr_text_raw_queries/export:
+    kind: training_text
+    backend: huggingface
+    files:
+    - configuration: cedr_text_raw_queries
+      split: export
+      file: data/cedr_text_raw_queries/export.jsonl.gz
+      sha256: 070d9597cb94c352e97b9aa52923b081ade61afd4759bf63a33afc4c1edd8c50
+      target: derived_data/cedr_train/text_raw/data_query.tsv
+      repo: searchivarius-tech/wikipedia_dpr_nq_sample
+      revision: 58c57759a8c4e01caa3194f21e58e44e1bae0c88
+  qrels/cedr_text_raw_qrels/export:
+    kind: qrels
+    backend: huggingface
+    files:
+    - configuration: cedr_text_raw_qrels
+      split: export
+      file: data/cedr_text_raw_qrels/export.jsonl.gz
+      sha256: c2b378e1d274287392649fd434f0efa85be1684907a88ebcf7d15e57d75c84ce
+      target: derived_data/cedr_train/text_raw/qrels.txt
+      repo: searchivarius-tech/wikipedia_dpr_nq_sample
+      revision: 58c57759a8c4e01caa3194f21e58e44e1bae0c88
+  runs/cedr_text_raw_candidates/dev:
+    kind: runs
+    backend: huggingface
+    files:
+    - configuration: cedr_text_raw_candidates
+      split: dev
+      file: data/cedr_text_raw_candidates/dev.jsonl.gz
+      sha256: 6356002b8b1ebfc4790fdc9a56b7b945b9e3537528d7e5aab2e8b8f54c83af43
+      target: derived_data/cedr_train/text_raw/test_run.txt
+      repo: searchivarius-tech/wikipedia_dpr_nq_sample
+      revision: 58c57759a8c4e01caa3194f21e58e44e1bae0c88
+  training_pairs/cedr_text_raw_pairs/train:
+    kind: training_pairs
+    backend: huggingface
+    files:
+    - configuration: cedr_text_raw_pairs
+      split: train
+      file: data/cedr_text_raw_pairs/train.jsonl.gz
+      sha256: 336ee1026b20c39b3bcb6f20bd00228096fe5d43320579f3cbf57b8f1a45409e
+      target: derived_data/cedr_train/text_raw/train_pairs.tsv
+      repo: searchivarius-tech/wikipedia_dpr_nq_sample
+      revision: 58c57759a8c4e01caa3194f21e58e44e1bae0c88
+  bitext/bitext_text_bert_tok/default:
+    kind: bitext
+    backend: huggingface
+    files:
+    - configuration: bitext_text_bert_tok
+      split: default
+      file: data/bitext_text_bert_tok/default.jsonl.gz
+      sha256: b94f7746ebac2bf20ecf071a01e5e57c9f39721929006ca3ea4677d8d66650e9
+      targets:
+        answer: derived_data/bitext/answer_text_bert_tok
+        question: derived_data/bitext/question_text_bert_tok
+      repo: searchivarius-tech/wikipedia_dpr_nq_sample
+      revision: 58c57759a8c4e01caa3194f21e58e44e1bae0c88
+  bitext/bitext_text_unlemm/default:
+    kind: bitext
+    backend: huggingface
+    files:
+    - configuration: bitext_text_unlemm
+      split: default
+      file: data/bitext_text_unlemm/default.jsonl.gz
+      sha256: c4a5fa6dbc9e2904bb1404b38204f6b0c41e7c19ebbe8ffbed9d97e987fad2a5
+      targets:
+        answer: derived_data/bitext/answer_text_unlemm
+        question: derived_data/bitext/question_text_unlemm
+      repo: searchivarius-tech/wikipedia_dpr_nq_sample
+      revision: 58c57759a8c4e01caa3194f21e58e44e1bae0c88
+  bitext/bitext_generated_text_bert_tok/default:
+    kind: bitext
+    backend: huggingface
+    files:
+    - configuration: bitext_generated_text_bert_tok
+      split: default
+      file: data/bitext_generated_text_bert_tok/default.jsonl.gz
+      sha256: 3a88fb5f71630ac581c2d8a491c99ad0ed13d5a48f1211468b140dd463e3a10c
+      targets:
+        answer: derived_data/bitext_generated/answer_text_bert_tok
+        question: derived_data/bitext_generated/question_text_bert_tok
+      repo: searchivarius-tech/wikipedia_dpr_nq_sample
+      revision: 58c57759a8c4e01caa3194f21e58e44e1bae0c88
