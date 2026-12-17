@@ -1,0 +1,574 @@
+schema: 1
+collection: kazqad
+resources:
+  queries/questions/dev:
+    kind: queries
+    backend: huggingface
+    files:
+    - configuration: questions
+      split: dev
+      file: data/questions/dev.jsonl.gz
+      sha256: 667977a03f08209061821c4ef289e92a2c499ba966ab2eb5cf317d60f5b5873a
+      target: input_data/dev/QuestionFields.jsonl
+      fields:
+      - query_id
+      - answer_list
+      - text_bert
+      - text_raw
+      - text_white_space
+      repo: searchivarius-tech/kazqad-ir-baselines-data
+      revision: 5cbe0f48dbbf2a8ee850cbeaff80536abdc0386e
+  qrels/judgments/dev:
+    kind: qrels
+    backend: huggingface
+    files:
+    - configuration: judgments
+      split: dev
+      file: data/judgments/dev.jsonl.gz
+      sha256: a020dd917e3e7a88d29581ffb8579f67e1f2dff3d1eaf399810702b34b71ece5
+      target: input_data/dev/qrels.txt
+      repo: searchivarius-tech/kazqad-ir-baselines-data
+      revision: 5cbe0f48dbbf2a8ee850cbeaff80536abdc0386e
+  documents/passages/pass:
+    kind: documents
+    backend: huggingface
+    files:
+    - configuration: passages
+      split: pass
+      file: data/passages/pass.jsonl.gz
+      sha256: e0aab73f2bf3347a8926437056395ab6f67faaeb9b22aa2b42a4685a00cc5ee8
+      target: input_data/pass/AnswerFields.jsonl.gz
+      fields:
+      - doc_id
+      - text_bert
+      - text_raw
+      - text_white_space
+      - title_bert
+      - title_text_raw
+      - title_text_white_space
+      - title_white_space
+      repo: searchivarius-tech/kazqad-ir-baselines-data
+      revision: 5cbe0f48dbbf2a8ee850cbeaff80536abdc0386e
+  queries/questions/test:
+    kind: queries
+    backend: huggingface
+    files:
+    - configuration: questions
+      split: test
+      file: data/questions/test.jsonl.gz
+      sha256: 0477b859d96e5203fd491715bd7141a4812fbc8703fdb87bf904b809bc1503da
+      target: input_data/test/QuestionFields.jsonl
+      fields:
+      - query_id
+      - answer_list
+      - text_bert
+      - text_raw
+      - text_white_space
+      repo: searchivarius-tech/kazqad-ir-baselines-data
+      revision: 5cbe0f48dbbf2a8ee850cbeaff80536abdc0386e
+  qrels/judgments/test:
+    kind: qrels
+    backend: huggingface
+    files:
+    - configuration: judgments
+      split: test
+      file: data/judgments/test.jsonl.gz
+      sha256: a98bcee3ad835c33759d497a81f08573df4dd9bcf1b9dd8fc6a06a552a51b201
+      target: input_data/test/qrels.txt
+      repo: searchivarius-tech/kazqad-ir-baselines-data
+      revision: 5cbe0f48dbbf2a8ee850cbeaff80536abdc0386e
+  queries/questions/train:
+    kind: queries
+    backend: huggingface
+    files:
+    - configuration: questions
+      split: train
+      file: data/questions/train.jsonl.gz
+      sha256: 40eb53388ea82de99b875bc129d9b3458a664b0ebadfa19b46c0895301b4f917
+      target: input_data/train/QuestionFields.jsonl
+      fields:
+      - query_id
+      - answer_list
+      - text_bert
+      - text_raw
+      - text_white_space
+      repo: searchivarius-tech/kazqad-ir-baselines-data
+      revision: 5cbe0f48dbbf2a8ee850cbeaff80536abdc0386e
+  qrels/judgments/train:
+    kind: qrels
+    backend: huggingface
+    files:
+    - configuration: judgments
+      split: train
+      file: data/judgments/train.jsonl.gz
+      sha256: 4e796ef60006cd92c978de74b07bf875548c9631f6a8cad4c1253f0d08765f32
+      target: input_data/train/qrels.txt
+      repo: searchivarius-tech/kazqad-ir-baselines-data
+      revision: 5cbe0f48dbbf2a8ee850cbeaff80536abdc0386e
+  qrels/judgments/train_answ_based_qrels_bm25_mix_model1:
+    kind: qrels
+    backend: huggingface
+    files:
+    - configuration: judgments
+      split: train_answ_based_qrels_bm25_mix_model1
+      file: data/judgments/train_answ_based_qrels_bm25_mix_model1.jsonl.gz
+      sha256: 9aa11b9d9305ca1f4b53bbf810a06e581e6b43422d1d8df6d2966b3d77acabec
+      target: input_data/train_answ_based_qrels_bm25_mix_model1/qrels.txt
+      repo: searchivarius-tech/kazqad-ir-baselines-data
+      revision: 5cbe0f48dbbf2a8ee850cbeaff80536abdc0386e
+  runs/bm25_mix_100/dev:
+    kind: runs
+    backend: huggingface
+    files:
+    - configuration: bm25_mix_100
+      split: dev
+      file: data/bm25_mix_100/dev.jsonl.gz
+      sha256: a57e84070cb91d4086eb26c3d951d6899b898e36250edd6cb5b62b57be162418
+      target: derived_data/trec_runs_cached/bm25_mix/dev/run_100.bz2
+      repo: searchivarius-tech/kazqad-ir-baselines-data
+      revision: 5cbe0f48dbbf2a8ee850cbeaff80536abdc0386e
+  runs/bm25_mix_1000/dev:
+    kind: runs
+    backend: huggingface
+    files:
+    - configuration: bm25_mix_1000
+      split: dev
+      file: data/bm25_mix_1000/dev.jsonl.gz
+      sha256: af15da40e40f95883d567f3495d2f9bb256b3032ec292bedf03873ea7a83e632
+      target: derived_data/trec_runs_cached/bm25_mix/dev/run_1000.bz2
+      repo: searchivarius-tech/kazqad-ir-baselines-data
+      revision: 5cbe0f48dbbf2a8ee850cbeaff80536abdc0386e
+  runs/bm25_mix_2000/dev:
+    kind: runs
+    backend: huggingface
+    files:
+    - configuration: bm25_mix_2000
+      split: dev
+      file: data/bm25_mix_2000/dev.jsonl.gz
+      sha256: d280f7d3e6baaa7211ad838df39faab033dbbce7d358f44741f55d2563892002
+      target: derived_data/trec_runs_cached/bm25_mix/dev/run_2000.bz2
+      repo: searchivarius-tech/kazqad-ir-baselines-data
+      revision: 5cbe0f48dbbf2a8ee850cbeaff80536abdc0386e
+  runs/bm25_mix_100/test:
+    kind: runs
+    backend: huggingface
+    files:
+    - configuration: bm25_mix_100
+      split: test
+      file: data/bm25_mix_100/test.jsonl.gz
+      sha256: a8976eb29a2c16c6f0034c718217dddcf896d200f14e22faf88cb57355f0c00b
+      target: derived_data/trec_runs_cached/bm25_mix/test/run_100.bz2
+      repo: searchivarius-tech/kazqad-ir-baselines-data
+      revision: 5cbe0f48dbbf2a8ee850cbeaff80536abdc0386e
+  runs/bm25_mix_1000/test:
+    kind: runs
+    backend: huggingface
+    files:
+    - configuration: bm25_mix_1000
+      split: test
+      file: data/bm25_mix_1000/test.jsonl.gz
+      sha256: 1b10be27077e78ceba18dca7aafc0c2f53d4e16a8a7bd1b7ae4ad0aecab418d4
+      target: derived_data/trec_runs_cached/bm25_mix/test/run_1000.bz2
+      repo: searchivarius-tech/kazqad-ir-baselines-data
+      revision: 5cbe0f48dbbf2a8ee850cbeaff80536abdc0386e
+  runs/bm25_mix_2000/test:
+    kind: runs
+    backend: huggingface
+    files:
+    - configuration: bm25_mix_2000
+      split: test
+      file: data/bm25_mix_2000/test.jsonl.gz
+      sha256: 17cfd6e518a2722b9ff9f70ae4ea0290a9b526fca671d5bb6413af50b745f0ca
+      target: derived_data/trec_runs_cached/bm25_mix/test/run_2000.bz2
+      repo: searchivarius-tech/kazqad-ir-baselines-data
+      revision: 5cbe0f48dbbf2a8ee850cbeaff80536abdc0386e
+  runs/bm25_mix_100/train:
+    kind: runs
+    backend: huggingface
+    files:
+    - configuration: bm25_mix_100
+      split: train
+      file: data/bm25_mix_100/train.jsonl.gz
+      sha256: c35d3ff08130c76a6a86f2bdaeebddcd46e078eecc0638294268c991e7c40add
+      target: derived_data/trec_runs_cached/bm25_mix/train/run_100.bz2
+      repo: searchivarius-tech/kazqad-ir-baselines-data
+      revision: 5cbe0f48dbbf2a8ee850cbeaff80536abdc0386e
+  runs/bm25_mix_1000/train:
+    kind: runs
+    backend: huggingface
+    files:
+    - configuration: bm25_mix_1000
+      split: train
+      file: data/bm25_mix_1000/train.jsonl.gz
+      sha256: e9b7f55c3a9a54cd9f63c9326809a20999ec4f682dfc3fc8e35813069db1dba6
+      target: derived_data/trec_runs_cached/bm25_mix/train/run_1000.bz2
+      repo: searchivarius-tech/kazqad-ir-baselines-data
+      revision: 5cbe0f48dbbf2a8ee850cbeaff80536abdc0386e
+  runs/bm25_mix_2000/train:
+    kind: runs
+    backend: huggingface
+    files:
+    - configuration: bm25_mix_2000
+      split: train
+      file: data/bm25_mix_2000/train.jsonl.gz
+      sha256: a7c58f26c0b97840210e387907aae80ce4238d11d1ecabde463ea82fe193d594
+      target: derived_data/trec_runs_cached/bm25_mix/train/run_2000.bz2
+      repo: searchivarius-tech/kazqad-ir-baselines-data
+      revision: 5cbe0f48dbbf2a8ee850cbeaff80536abdc0386e
+  runs/bm25_mix_model1_100/dev:
+    kind: runs
+    backend: huggingface
+    files:
+    - configuration: bm25_mix_model1_100
+      split: dev
+      file: data/bm25_mix_model1_100/dev.jsonl.gz
+      sha256: 274930af6aab2044c729c6e44cb4cc93ce1016ff49b9471d12b18c7b0c6f616c
+      target: derived_data/trec_runs_cached/bm25_mix_model1/dev/run_100.bz2
+      repo: searchivarius-tech/kazqad-ir-baselines-data
+      revision: 5cbe0f48dbbf2a8ee850cbeaff80536abdc0386e
+  runs/bm25_mix_model1_1000/dev:
+    kind: runs
+    backend: huggingface
+    files:
+    - configuration: bm25_mix_model1_1000
+      split: dev
+      file: data/bm25_mix_model1_1000/dev.jsonl.gz
+      sha256: a9dc53e16f1a137085dc06824cc80773f2174d3c0ba1acb8cd6861f4fab5a2c4
+      target: derived_data/trec_runs_cached/bm25_mix_model1/dev/run_1000.bz2
+      repo: searchivarius-tech/kazqad-ir-baselines-data
+      revision: 5cbe0f48dbbf2a8ee850cbeaff80536abdc0386e
+  runs/bm25_mix_model1_100/test:
+    kind: runs
+    backend: huggingface
+    files:
+    - configuration: bm25_mix_model1_100
+      split: test
+      file: data/bm25_mix_model1_100/test.jsonl.gz
+      sha256: 3c1b2876fa5f0c0a549c8d855bdff57a74beeaab38d7e4e6f5652ffaa8622fef
+      target: derived_data/trec_runs_cached/bm25_mix_model1/test/run_100.bz2
+      repo: searchivarius-tech/kazqad-ir-baselines-data
+      revision: 5cbe0f48dbbf2a8ee850cbeaff80536abdc0386e
+  runs/bm25_mix_model1_1000/test:
+    kind: runs
+    backend: huggingface
+    files:
+    - configuration: bm25_mix_model1_1000
+      split: test
+      file: data/bm25_mix_model1_1000/test.jsonl.gz
+      sha256: b50c5d5269a961419f028b83884363680f0069edfb82ffca23ebe36f11d0975f
+      target: derived_data/trec_runs_cached/bm25_mix_model1/test/run_1000.bz2
+      repo: searchivarius-tech/kazqad-ir-baselines-data
+      revision: 5cbe0f48dbbf2a8ee850cbeaff80536abdc0386e
+  runs/bm25_mix_model1_100/train:
+    kind: runs
+    backend: huggingface
+    files:
+    - configuration: bm25_mix_model1_100
+      split: train
+      file: data/bm25_mix_model1_100/train.jsonl.gz
+      sha256: 5ebf5f627a09865cc93b281e3a5acb3646c4234ef224b712c7561ecddf4e7b79
+      target: derived_data/trec_runs_cached/bm25_mix_model1/train/run_100.bz2
+      repo: searchivarius-tech/kazqad-ir-baselines-data
+      revision: 5cbe0f48dbbf2a8ee850cbeaff80536abdc0386e
+  runs/bm25_mix_model1_1000/train:
+    kind: runs
+    backend: huggingface
+    files:
+    - configuration: bm25_mix_model1_1000
+      split: train
+      file: data/bm25_mix_model1_1000/train.jsonl.gz
+      sha256: 5b7bb4170343c0e93c781613b668d42dd0ba01425bf3df37d77ab23e758dc031
+      target: derived_data/trec_runs_cached/bm25_mix_model1/train/run_1000.bz2
+      repo: searchivarius-tech/kazqad-ir-baselines-data
+      revision: 5cbe0f48dbbf2a8ee850cbeaff80536abdc0386e
+  runs/bm25_title_text_white_space_100/dev:
+    kind: runs
+    backend: huggingface
+    files:
+    - configuration: bm25_title_text_white_space_100
+      split: dev
+      file: data/bm25_title_text_white_space_100/dev.jsonl.gz
+      sha256: 0879c394b26708c932e114eab1735c008478c5801d9444a707c6e02bdc08f06a
+      target: derived_data/trec_runs_cached/bm25_title_text_white_space/dev/run_100.bz2
+      repo: searchivarius-tech/kazqad-ir-baselines-data
+      revision: 5cbe0f48dbbf2a8ee850cbeaff80536abdc0386e
+  runs/bm25_title_text_white_space_1000/dev:
+    kind: runs
+    backend: huggingface
+    files:
+    - configuration: bm25_title_text_white_space_1000
+      split: dev
+      file: data/bm25_title_text_white_space_1000/dev.jsonl.gz
+      sha256: 4c1a3516d192fac35bbe834473c415e799f4ab4a71d2230513429e22bb46761e
+      target: derived_data/trec_runs_cached/bm25_title_text_white_space/dev/run_1000.bz2
+      repo: searchivarius-tech/kazqad-ir-baselines-data
+      revision: 5cbe0f48dbbf2a8ee850cbeaff80536abdc0386e
+  runs/bm25_title_text_white_space_100/test:
+    kind: runs
+    backend: huggingface
+    files:
+    - configuration: bm25_title_text_white_space_100
+      split: test
+      file: data/bm25_title_text_white_space_100/test.jsonl.gz
+      sha256: b5ec5f064665ba9eb6e9aebcf165e297905e40a13b7afa43874f35cc77e60b3f
+      target: derived_data/trec_runs_cached/bm25_title_text_white_space/test/run_100.bz2
+      repo: searchivarius-tech/kazqad-ir-baselines-data
+      revision: 5cbe0f48dbbf2a8ee850cbeaff80536abdc0386e
+  runs/bm25_title_text_white_space_1000/test:
+    kind: runs
+    backend: huggingface
+    files:
+    - configuration: bm25_title_text_white_space_1000
+      split: test
+      file: data/bm25_title_text_white_space_1000/test.jsonl.gz
+      sha256: 21f4905086694cd8252c65042d67c710691357baab8ecc55544c1d476de535d9
+      target: derived_data/trec_runs_cached/bm25_title_text_white_space/test/run_1000.bz2
+      repo: searchivarius-tech/kazqad-ir-baselines-data
+      revision: 5cbe0f48dbbf2a8ee850cbeaff80536abdc0386e
+  runs/bm25_title_text_white_space_100/train:
+    kind: runs
+    backend: huggingface
+    files:
+    - configuration: bm25_title_text_white_space_100
+      split: train
+      file: data/bm25_title_text_white_space_100/train.jsonl.gz
+      sha256: 913dc29aab4e7c55b70b6f00db3b95af9cee683a1026458bff9d5eb073f16ccf
+      target: derived_data/trec_runs_cached/bm25_title_text_white_space/train/run_100.bz2
+      repo: searchivarius-tech/kazqad-ir-baselines-data
+      revision: 5cbe0f48dbbf2a8ee850cbeaff80536abdc0386e
+  runs/bm25_title_text_white_space_1000/train:
+    kind: runs
+    backend: huggingface
+    files:
+    - configuration: bm25_title_text_white_space_1000
+      split: train
+      file: data/bm25_title_text_white_space_1000/train.jsonl.gz
+      sha256: e7bfb4d6a237ec153471ff18d8cf514e32cf38087cc97c8f4de6665884d8b329
+      target: derived_data/trec_runs_cached/bm25_title_text_white_space/train/run_1000.bz2
+      repo: searchivarius-tech/kazqad-ir-baselines-data
+      revision: 5cbe0f48dbbf2a8ee850cbeaff80536abdc0386e
+  training_text/cedr_train_mixed_bm25_mix_model1_cand_train_100_documents/export:
+    kind: training_text
+    backend: huggingface
+    files:
+    - configuration: cedr_train_mixed_bm25_mix_model1_cand_train_100_documents
+      split: export
+      file: data/cedr_train_mixed_bm25_mix_model1_cand_train_100_documents/export.jsonl.gz
+      sha256: a749a6b9ed0c182d81bdc055a0cb9f128392ec67ddc20cf051a8f73c52ef691d
+      target: derived_data/cedr_train_mixed_bm25_mix_model1_cand_train_100/data_docs.tsv
+      repo: searchivarius-tech/kazqad-ir-baselines-data
+      revision: 5cbe0f48dbbf2a8ee850cbeaff80536abdc0386e
+  training_text/cedr_train_mixed_bm25_mix_model1_cand_train_100_queries/export:
+    kind: training_text
+    backend: huggingface
+    files:
+    - configuration: cedr_train_mixed_bm25_mix_model1_cand_train_100_queries
+      split: export
+      file: data/cedr_train_mixed_bm25_mix_model1_cand_train_100_queries/export.jsonl.gz
+      sha256: 6737847fdd4a26cc7553313d1c79c1d1cbcc45402288950148e7043588c6b103
+      target: derived_data/cedr_train_mixed_bm25_mix_model1_cand_train_100/data_query.tsv
+      repo: searchivarius-tech/kazqad-ir-baselines-data
+      revision: 5cbe0f48dbbf2a8ee850cbeaff80536abdc0386e
+  qrels/cedr_train_mixed_bm25_mix_model1_cand_train_100_qrels/export:
+    kind: qrels
+    backend: huggingface
+    files:
+    - configuration: cedr_train_mixed_bm25_mix_model1_cand_train_100_qrels
+      split: export
+      file: data/cedr_train_mixed_bm25_mix_model1_cand_train_100_qrels/export.jsonl.gz
+      sha256: 90161d0e59a12673482c0a6efe379327df2d9aa483bf4796b9a6058b99ec0441
+      target: derived_data/cedr_train_mixed_bm25_mix_model1_cand_train_100/qrels.txt
+      repo: searchivarius-tech/kazqad-ir-baselines-data
+      revision: 5cbe0f48dbbf2a8ee850cbeaff80536abdc0386e
+  runs/cedr_train_mixed_bm25_mix_model1_cand_train_100_candidates/dev:
+    kind: runs
+    backend: huggingface
+    files:
+    - configuration: cedr_train_mixed_bm25_mix_model1_cand_train_100_candidates
+      split: dev
+      file: data/cedr_train_mixed_bm25_mix_model1_cand_train_100_candidates/dev.jsonl.gz
+      sha256: 8ce05ba6533dc9548261cc5d22a3f7c0e0ce69ade5859655835273c410af6836
+      target: derived_data/cedr_train_mixed_bm25_mix_model1_cand_train_100/test_run.txt
+      repo: searchivarius-tech/kazqad-ir-baselines-data
+      revision: 5cbe0f48dbbf2a8ee850cbeaff80536abdc0386e
+  training_pairs/cedr_train_mixed_bm25_mix_model1_cand_train_100_pairs/train:
+    kind: training_pairs
+    backend: huggingface
+    files:
+    - configuration: cedr_train_mixed_bm25_mix_model1_cand_train_100_pairs
+      split: train
+      file: data/cedr_train_mixed_bm25_mix_model1_cand_train_100_pairs/train.jsonl.gz
+      sha256: 4b585c00cd9f520cd599ce0e49df5b4bb776ff488ecd31d4cca9a82d27cb287f
+      target: derived_data/cedr_train_mixed_bm25_mix_model1_cand_train_100/train_pairs.tsv
+      repo: searchivarius-tech/kazqad-ir-baselines-data
+      revision: 5cbe0f48dbbf2a8ee850cbeaff80536abdc0386e
+  bitext/bitext_context_wind_5_text_white_space/default:
+    kind: bitext
+    backend: huggingface
+    files:
+    - configuration: bitext_context_wind_5_text_white_space
+      split: default
+      file: data/bitext_context_wind_5_text_white_space/default.jsonl.gz
+      sha256: e18e33fd799f4565b3359fb29a3ea2ceef69a3dc0908a3a26e5e66a3e31fa404
+      targets:
+        answer: derived_data/bitext.context_wind_5/answer_text_white_space
+        question: derived_data/bitext.context_wind_5/question_text_white_space
+      repo: searchivarius-tech/kazqad-ir-baselines-data
+      revision: 5cbe0f48dbbf2a8ee850cbeaff80536abdc0386e
+  model1/giza_text_white_space/default:
+    kind: model1
+    backend: r2
+    files:
+    - target: derived_data/giza/text_white_space/output.t1.5.bin
+      key: flexneuart-data/kazqad/model1/giza_text_white_space/default/v1/a51fca0b4c7bc23a2a1023de4d8c64b9abf912ed9575e1a79d12326d6c535cc5/derived_data/giza/text_white_space/output.t1.5.bin
+      sha256: a51fca0b4c7bc23a2a1023de4d8c64b9abf912ed9575e1a79d12326d6c535cc5
+      bucket: searchivarius-tech
+      endpoint: https://361b56e622a4eab97e3e763cb1ba206b.r2.cloudflarestorage.com
+      public_base_url: https://pub-b634586b6a4b40f8a7157b208dffd5f7.r2.dev
+    - target: derived_data/giza/text_white_space/source.vcb
+      key: flexneuart-data/kazqad/model1/giza_text_white_space/default/v1/66af8b359ed469c0db9967fb0c5219d9baea1f53b31c6c271a2704236c7c492c/derived_data/giza/text_white_space/source.vcb
+      sha256: 66af8b359ed469c0db9967fb0c5219d9baea1f53b31c6c271a2704236c7c492c
+      bucket: searchivarius-tech
+      endpoint: https://361b56e622a4eab97e3e763cb1ba206b.r2.cloudflarestorage.com
+      public_base_url: https://pub-b634586b6a4b40f8a7157b208dffd5f7.r2.dev
+    - target: derived_data/giza/text_white_space/target.vcb
+      key: flexneuart-data/kazqad/model1/giza_text_white_space/default/v1/077c1e5ab028ddc77615b577f65b37e304e125f22a71b7714a4eea4d44995504/derived_data/giza/text_white_space/target.vcb
+      sha256: 077c1e5ab028ddc77615b577f65b37e304e125f22a71b7714a4eea4d44995504
+      bucket: searchivarius-tech
+      endpoint: https://361b56e622a4eab97e3e763cb1ba206b.r2.cloudflarestorage.com
+      public_base_url: https://pub-b634586b6a4b40f8a7157b208dffd5f7.r2.dev
+  feature_model/exper_desc_models_bm25_mix_model/default:
+    kind: feature_model
+    backend: r2
+    files:
+    - target: exper_desc/models/bm25_mix.model
+      key: flexneuart-data/kazqad/feature_model/exper_desc_models_bm25_mix_model/default/v1/ae2e5d19a9d42b691a4e287df68357ba7112d0b839fabab1e980f8a16fd011a3/exper_desc/models/bm25_mix.model
+      sha256: ae2e5d19a9d42b691a4e287df68357ba7112d0b839fabab1e980f8a16fd011a3
+      bucket: searchivarius-tech
+      endpoint: https://361b56e622a4eab97e3e763cb1ba206b.r2.cloudflarestorage.com
+      public_base_url: https://pub-b634586b6a4b40f8a7157b208dffd5f7.r2.dev
+  feature_model/exper_desc_models_bm25_mix_model1_model/default:
+    kind: feature_model
+    backend: r2
+    files:
+    - target: exper_desc/models/bm25_mix_model1.model
+      key: flexneuart-data/kazqad/feature_model/exper_desc_models_bm25_mix_model1_model/default/v1/7bfbb587604cd060aa6e2b957a5d87c6d5635dec1ef9f8ceead059e66202f06d/exper_desc/models/bm25_mix_model1.model
+      sha256: 7bfbb587604cd060aa6e2b957a5d87c6d5635dec1ef9f8ceead059e66202f06d
+      bucket: searchivarius-tech
+      endpoint: https://361b56e622a4eab97e3e763cb1ba206b.r2.cloudflarestorage.com
+      public_base_url: https://pub-b634586b6a4b40f8a7157b208dffd5f7.r2.dev
+  experiment_config/exper_desc/default:
+    kind: experiment_config
+    backend: r2
+    files:
+    - target: exper_desc/bm25_title_text_white_space_conf.json
+      key: flexneuart-data/kazqad/experiment_config/exper_desc/default/v1/87ea4a8ce96971e77650706dcc3b24d95de335d5b24ca81c813351546c2767e0/exper_desc/bm25_title_text_white_space_conf.json
+      sha256: 87ea4a8ce96971e77650706dcc3b24d95de335d5b24ca81c813351546c2767e0
+      bucket: searchivarius-tech
+      endpoint: https://361b56e622a4eab97e3e763cb1ba206b.r2.cloudflarestorage.com
+      public_base_url: https://pub-b634586b6a4b40f8a7157b208dffd5f7.r2.dev
+    - target: exper_desc/extractors/bm25_mix.json
+      key: flexneuart-data/kazqad/experiment_config/exper_desc/default/v1/829c04805300133aed4eb1802bb9c56a7002cf681e572b8e2ba7304bbebe6a78/exper_desc/extractors/bm25_mix.json
+      sha256: 829c04805300133aed4eb1802bb9c56a7002cf681e572b8e2ba7304bbebe6a78
+      bucket: searchivarius-tech
+      endpoint: https://361b56e622a4eab97e3e763cb1ba206b.r2.cloudflarestorage.com
+      public_base_url: https://pub-b634586b6a4b40f8a7157b208dffd5f7.r2.dev
+    - target: exper_desc/extractors/bm25_mix_model1.json
+      key: flexneuart-data/kazqad/experiment_config/exper_desc/default/v1/9c3e240b03345e5caf5e007a2b67359c121d9ba16293fb1cb1f915026002c9a3/exper_desc/extractors/bm25_mix_model1.json
+      sha256: 9c3e240b03345e5caf5e007a2b67359c121d9ba16293fb1cb1f915026002c9a3
+      bucket: searchivarius-tech
+      endpoint: https://361b56e622a4eab97e3e763cb1ba206b.r2.cloudflarestorage.com
+      public_base_url: https://pub-b634586b6a4b40f8a7157b208dffd5f7.r2.dev
+    - target: exper_desc/extractors/rank_server_8080.json
+      key: flexneuart-data/kazqad/experiment_config/exper_desc/default/v1/cfb900bfde97b3fcc932155652dfab14ca983a8e2df57bc9e74edeb177b089b4/exper_desc/extractors/rank_server_8080.json
+      sha256: cfb900bfde97b3fcc932155652dfab14ca983a8e2df57bc9e74edeb177b089b4
+      bucket: searchivarius-tech
+      endpoint: https://361b56e622a4eab97e3e763cb1ba206b.r2.cloudflarestorage.com
+      public_base_url: https://pub-b634586b6a4b40f8a7157b208dffd5f7.r2.dev
+    - target: exper_desc/models/one_feat.model
+      key: flexneuart-data/kazqad/experiment_config/exper_desc/default/v1/27d589f3cd36e2919bf192128be1d90f71d7e267f9a4e527ba14318f25eb6e4b/exper_desc/models/one_feat.model
+      sha256: 27d589f3cd36e2919bf192128be1d90f71d7e267f9a4e527ba14318f25eb6e4b
+      bucket: searchivarius-tech
+      endpoint: https://361b56e622a4eab97e3e763cb1ba206b.r2.cloudflarestorage.com
+      public_base_url: https://pub-b634586b6a4b40f8a7157b208dffd5f7.r2.dev
+    - target: exper_desc/run_bm25_mix_model1_rank_server_test.json
+      key: flexneuart-data/kazqad/experiment_config/exper_desc/default/v1/29f111ab133fb5eae0d20c029fca7d3107fea4cddd55da560c48c16010b226fd/exper_desc/run_bm25_mix_model1_rank_server_test.json
+      sha256: 29f111ab133fb5eae0d20c029fca7d3107fea4cddd55da560c48c16010b226fd
+      bucket: searchivarius-tech
+      endpoint: https://361b56e622a4eab97e3e763cb1ba206b.r2.cloudflarestorage.com
+      public_base_url: https://pub-b634586b6a4b40f8a7157b208dffd5f7.r2.dev
+    - target: exper_desc/run_bm25_mix_model1_test.json
+      key: flexneuart-data/kazqad/experiment_config/exper_desc/default/v1/dc4af2626dc7a47d4c03a45e213561bb9e4aa10a825c50baf0aa1b4507a77924/exper_desc/run_bm25_mix_model1_test.json
+      sha256: dc4af2626dc7a47d4c03a45e213561bb9e4aa10a825c50baf0aa1b4507a77924
+      bucket: searchivarius-tech
+      endpoint: https://361b56e622a4eab97e3e763cb1ba206b.r2.cloudflarestorage.com
+      public_base_url: https://pub-b634586b6a4b40f8a7157b208dffd5f7.r2.dev
+    - target: exper_desc/run_bm25_mix_model1_train.json
+      key: flexneuart-data/kazqad/experiment_config/exper_desc/default/v1/744c47b2daa2a4597f79d4386e436bd533d31b649f72a0da8600757e4dbbaaed/exper_desc/run_bm25_mix_model1_train.json
+      sha256: 744c47b2daa2a4597f79d4386e436bd533d31b649f72a0da8600757e4dbbaaed
+      bucket: searchivarius-tech
+      endpoint: https://361b56e622a4eab97e3e763cb1ba206b.r2.cloudflarestorage.com
+      public_base_url: https://pub-b634586b6a4b40f8a7157b208dffd5f7.r2.dev
+    - target: exper_desc/run_bm25_mix_test.json
+      key: flexneuart-data/kazqad/experiment_config/exper_desc/default/v1/acbc3ce977758358d076c96f43bddb8cad3eb8d8f31cb1314c14bef2097e982d/exper_desc/run_bm25_mix_test.json
+      sha256: acbc3ce977758358d076c96f43bddb8cad3eb8d8f31cb1314c14bef2097e982d
+      bucket: searchivarius-tech
+      endpoint: https://361b56e622a4eab97e3e763cb1ba206b.r2.cloudflarestorage.com
+      public_base_url: https://pub-b634586b6a4b40f8a7157b208dffd5f7.r2.dev
+    - target: exper_desc/run_bm25_mix_train.json
+      key: flexneuart-data/kazqad/experiment_config/exper_desc/default/v1/b9ec64af2196b723c74af1728abd445e98602c0c929865d7f3301cebe118fb17/exper_desc/run_bm25_mix_train.json
+      sha256: b9ec64af2196b723c74af1728abd445e98602c0c929865d7f3301cebe118fb17
+      bucket: searchivarius-tech
+      endpoint: https://361b56e622a4eab97e3e763cb1ba206b.r2.cloudflarestorage.com
+      public_base_url: https://pub-b634586b6a4b40f8a7157b208dffd5f7.r2.dev
+    - target: exper_desc/run_bm25_title_text_white_space_test.json
+      key: flexneuart-data/kazqad/experiment_config/exper_desc/default/v1/57a4d0e30de738c22b690735ec645cc0cec43f4cd1495e2107af54c7180801da/exper_desc/run_bm25_title_text_white_space_test.json
+      sha256: 57a4d0e30de738c22b690735ec645cc0cec43f4cd1495e2107af54c7180801da
+      bucket: searchivarius-tech
+      endpoint: https://361b56e622a4eab97e3e763cb1ba206b.r2.cloudflarestorage.com
+      public_base_url: https://pub-b634586b6a4b40f8a7157b208dffd5f7.r2.dev
+  experiment_config/model_conf/default:
+    kind: experiment_config
+    backend: r2
+    files:
+    - target: model_conf/mbert.json
+      key: flexneuart-data/kazqad/experiment_config/model_conf/default/v1/9e8e1ce80f2dabad3a0e3be9b9ccd31bb844288f470f265493de4fd5d7f77be9/model_conf/mbert.json
+      sha256: 9e8e1ce80f2dabad3a0e3be9b9ccd31bb844288f470f265493de4fd5d7f77be9
+      bucket: searchivarius-tech
+      endpoint: https://361b56e622a4eab97e3e763cb1ba206b.r2.cloudflarestorage.com
+      public_base_url: https://pub-b634586b6a4b40f8a7157b208dffd5f7.r2.dev
+    - target: model_conf/xlm_r.json
+      key: flexneuart-data/kazqad/experiment_config/model_conf/default/v1/ea1a397e4bf80d29269e92c689b6ceca7e25fd320261343c29093d06818e417f/model_conf/xlm_r.json
+      sha256: ea1a397e4bf80d29269e92c689b6ceca7e25fd320261343c29093d06818e417f
+      bucket: searchivarius-tech
+      endpoint: https://361b56e622a4eab97e3e763cb1ba206b.r2.cloudflarestorage.com
+      public_base_url: https://pub-b634586b6a4b40f8a7157b208dffd5f7.r2.dev
+  lucene_index/lucene_index_title_text_white_space/default:
+    kind: lucene_index
+    backend: r2
+    files:
+    - target: lucene_index_title_text_white_space/_0.cfe
+      key: flexneuart-data/kazqad/lucene_index/lucene_index_title_text_white_space/default/v1/5b68630a2d6d34b3dca6a3300e09eb51e4112a3ed7f14b798f3c82a4cc73bf26/lucene_index_title_text_white_space/_0.cfe
+      sha256: 5b68630a2d6d34b3dca6a3300e09eb51e4112a3ed7f14b798f3c82a4cc73bf26
+      bucket: searchivarius-tech
+      endpoint: https://361b56e622a4eab97e3e763cb1ba206b.r2.cloudflarestorage.com
+      public_base_url: https://pub-b634586b6a4b40f8a7157b208dffd5f7.r2.dev
+    - target: lucene_index_title_text_white_space/_0.cfs
+      key: flexneuart-data/kazqad/lucene_index/lucene_index_title_text_white_space/default/v1/6dfdec6965ae69db32e1148643855bc73b59f57bc14d9f54652865cbafe192e9/lucene_index_title_text_white_space/_0.cfs
+      sha256: 6dfdec6965ae69db32e1148643855bc73b59f57bc14d9f54652865cbafe192e9
+      bucket: searchivarius-tech
+      endpoint: https://361b56e622a4eab97e3e763cb1ba206b.r2.cloudflarestorage.com
+      public_base_url: https://pub-b634586b6a4b40f8a7157b208dffd5f7.r2.dev
+    - target: lucene_index_title_text_white_space/_0.si
+      key: flexneuart-data/kazqad/lucene_index/lucene_index_title_text_white_space/default/v1/27ebe7d0b64413b40299a154260015efdd69aef5e29df66d3af643e65d3bd93c/lucene_index_title_text_white_space/_0.si
+      sha256: 27ebe7d0b64413b40299a154260015efdd69aef5e29df66d3af643e65d3bd93c
+      bucket: searchivarius-tech
+      endpoint: https://361b56e622a4eab97e3e763cb1ba206b.r2.cloudflarestorage.com
+      public_base_url: https://pub-b634586b6a4b40f8a7157b208dffd5f7.r2.dev
+    - target: lucene_index_title_text_white_space/segments_1
+      key: flexneuart-data/kazqad/lucene_index/lucene_index_title_text_white_space/default/v1/6aa0b8675f02a2d3b6e91d4227e467418a356453efcf0ccba7d7d827f6cfa364/lucene_index_title_text_white_space/segments_1
+      sha256: 6aa0b8675f02a2d3b6e91d4227e467418a356453efcf0ccba7d7d827f6cfa364
+      bucket: searchivarius-tech
+      endpoint: https://361b56e622a4eab97e3e763cb1ba206b.r2.cloudflarestorage.com
+      public_base_url: https://pub-b634586b6a4b40f8a7157b208dffd5f7.r2.dev
+    target: lucene_index_title_text_white_space
