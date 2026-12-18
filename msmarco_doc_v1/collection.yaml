@@ -1,0 +1,143 @@
+schema: 1
+collection: msmarco_doc_v1
+resources:
+  training_text/cedr_training_debiased_text_raw_documents/export:
+    kind: training_text
+    backend: huggingface
+    files:
+    - configuration: cedr_training_debiased_text_raw_documents
+      split: export
+      file: data/cedr_training_debiased_text_raw_documents/export.jsonl.gz
+      sha256: 2698d933afd03fce79df90cc90ad71a4812c6022fbd2876c2919e05de7db6c7f
+      target: derived_data/training/debiased/text_raw/data_docs.tsv
+      repo: searchivarius-tech/msmarco-doc-v1
+      revision: adafe8f440ff6dd34e9bbfa0c77a7b5d606f97cc
+  training_text/cedr_training_debiased_text_raw_queries/export:
+    kind: training_text
+    backend: huggingface
+    files:
+    - configuration: cedr_training_debiased_text_raw_queries
+      split: export
+      file: data/cedr_training_debiased_text_raw_queries/export.jsonl.gz
+      sha256: db4456eb747dbae6c64f8d0adfd077b9a3c0d67323fbd15e757b170e78e3b90c
+      target: derived_data/training/debiased/text_raw/data_query.tsv
+      repo: searchivarius-tech/msmarco-doc-v1
+      revision: adafe8f440ff6dd34e9bbfa0c77a7b5d606f97cc
+  qrels/cedr_training_debiased_text_raw_qrels/export:
+    kind: qrels
+    backend: huggingface
+    files:
+    - configuration: cedr_training_debiased_text_raw_qrels
+      split: export
+      file: data/cedr_training_debiased_text_raw_qrels/export.jsonl.gz
+      sha256: 9fbdd60e304d050083fb81ffe7ac38e4bf03f7f8989e66efd9ae047ffdaa6507
+      target: derived_data/training/debiased/text_raw/qrels.txt
+      repo: searchivarius-tech/msmarco-doc-v1
+      revision: adafe8f440ff6dd34e9bbfa0c77a7b5d606f97cc
+  runs/cedr_training_debiased_text_raw_candidates/dev:
+    kind: runs
+    backend: huggingface
+    files:
+    - configuration: cedr_training_debiased_text_raw_candidates
+      split: dev
+      file: data/cedr_training_debiased_text_raw_candidates/dev.jsonl.gz
+      sha256: 0539f1fd7b5e14d6518b7a05695b5b270b4f66c9d30060b4ec079a60742a5cb3
+      target: derived_data/training/debiased/text_raw/test_run.txt
+      repo: searchivarius-tech/msmarco-doc-v1
+      revision: adafe8f440ff6dd34e9bbfa0c77a7b5d606f97cc
+  training_pairs/cedr_training_debiased_text_raw_pairs/train:
+    kind: training_pairs
+    backend: huggingface
+    files:
+    - configuration: cedr_training_debiased_text_raw_pairs
+      split: train
+      file: data/cedr_training_debiased_text_raw_pairs/train.jsonl.gz
+      sha256: b6da0fa9c37d8ca23d0c187d5e38967fddfd4206acf0da52d104b1ebebd89f22
+      target: derived_data/training/debiased/text_raw/train_pairs.tsv
+      repo: searchivarius-tech/msmarco-doc-v1
+      revision: adafe8f440ff6dd34e9bbfa0c77a7b5d606f97cc
+  training_text/cedr_training_original_text_raw_documents/export:
+    kind: training_text
+    backend: huggingface
+    files:
+    - configuration: cedr_training_original_text_raw_documents
+      split: export
+      file: data/cedr_training_original_text_raw_documents/export.jsonl.gz
+      sha256: ce57f71329add3b8087895ffde2ddab848662ed1b470782c69db26a2ab1cb936
+      target: derived_data/training/original/text_raw/data_docs.tsv
+      repo: searchivarius-tech/msmarco-doc-v1
+      revision: adafe8f440ff6dd34e9bbfa0c77a7b5d606f97cc
+  training_text/cedr_training_original_text_raw_queries/export:
+    kind: training_text
+    backend: huggingface
+    files:
+    - configuration: cedr_training_original_text_raw_queries
+      split: export
+      file: data/cedr_training_original_text_raw_queries/export.jsonl.gz
+      sha256: db4456eb747dbae6c64f8d0adfd077b9a3c0d67323fbd15e757b170e78e3b90c
+      target: derived_data/training/original/text_raw/data_query.tsv
+      repo: searchivarius-tech/msmarco-doc-v1
+      revision: adafe8f440ff6dd34e9bbfa0c77a7b5d606f97cc
+  qrels/cedr_training_original_text_raw_qrels/export:
+    kind: qrels
+    backend: huggingface
+    files:
+    - configuration: cedr_training_original_text_raw_qrels
+      split: export
+      file: data/cedr_training_original_text_raw_qrels/export.jsonl.gz
+      sha256: 9fbdd60e304d050083fb81ffe7ac38e4bf03f7f8989e66efd9ae047ffdaa6507
+      target: derived_data/training/original/text_raw/qrels.txt
+      repo: searchivarius-tech/msmarco-doc-v1
+      revision: adafe8f440ff6dd34e9bbfa0c77a7b5d606f97cc
+  runs/cedr_training_original_text_raw_candidates/dev:
+    kind: runs
+    backend: huggingface
+    files:
+    - configuration: cedr_training_original_text_raw_candidates
+      split: dev
+      file: data/cedr_training_original_text_raw_candidates/dev.jsonl.gz
+      sha256: 2d173f4bc5bb54fdbd5dedc81dfa266bfda81aec1e48d64bca89d40b4923af72
+      target: derived_data/training/original/text_raw/test_run.txt
+      repo: searchivarius-tech/msmarco-doc-v1
+      revision: adafe8f440ff6dd34e9bbfa0c77a7b5d606f97cc
+  training_pairs/cedr_training_original_text_raw_pairs/train:
+    kind: training_pairs
+    backend: huggingface
+    files:
+    - configuration: cedr_training_original_text_raw_pairs
+      split: train
+      file: data/cedr_training_original_text_raw_pairs/train.jsonl.gz
+      sha256: 3c2ddc594e4fd02508f9a9ce1e3b27bc307d80fa4032c4b89a635cc305cde504
+      target: derived_data/training/original/text_raw/train_pairs.tsv
+      repo: searchivarius-tech/msmarco-doc-v1
+      revision: adafe8f440ff6dd34e9bbfa0c77a7b5d606f97cc
+  training_triples/sbert_original/train:
+    kind: training_triples
+    backend: huggingface
+    files:
+    - configuration: original
+      split: train
+      file: data/original/train.jsonl.gz
+      sha256: 9ddc029d4868e60cfa1b0955135fadf3814f02260586aa4c47f8a3aa28e69213
+      target: derived_data/training/original/sbert/triples.jsonl
+      sampling:
+        epochs: 1
+        negatives: 1
+        seed: 0
+      repo: searchivarius-tech/msmarco-doc-v1-sbert-original
+      revision: aa8958cac5f0254952cf9182f7365e6f1f2fa099
+  training_triples/sbert_debiased/train:
+    kind: training_triples
+    backend: huggingface
+    files:
+    - configuration: debiased
+      split: train
+      file: data/debiased/train.jsonl.gz
+      sha256: ae8cefa463a4e0e3cab6dfbfc6e243ecec1691dfef6311b0e815d569674d1cb6
+      target: derived_data/training/debiased/sbert/triples.jsonl
+      sampling:
+        epochs: 1
+        negatives: 1
+        seed: 0
+      repo: searchivarius-tech/msmarco-doc-v1-sbert-debiased
+      revision: 6f0f317b1197cb26691357ddf8eb5259f22407f7

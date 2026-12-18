@@ -3,3 +3,4 @@ collections:
   wikipedia_dpr_nq_sample: wikipedia_dpr_nq_sample/collection.yaml
   msmarco_farrelevant: msmarco_farrelevant/collection.yaml
   kazqad: kazqad/collection.yaml
+  msmarco_doc_v1: msmarco_doc_v1/collection.yaml
